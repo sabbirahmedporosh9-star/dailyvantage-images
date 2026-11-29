@@ -1169,3 +1169,12 @@ Facts: Pavel Durov X post 2026-11-27; 9to5Mac 2026-11-28; India Today 2026-11-28
 | Footage | Pexels videos 12893579, 18069803, 5377696, 5495899, 5925283, 7989667 | Pexels contributors | Pexels License (illustrative stock) |
 | Music | Take a Chance | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Take a Chance" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: TechCrunch 2026-11-28; Unite.AI; India Today.
+
+## 2026-11-30
+
+### 2026-11-29 7pm: Reel 2026/11/30/0830-final.mp4 (YouTube Home feed redesign adds Like/Comment/Save buttons, kinetic_text 17.7s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 10374888, 17512949, 6974194, 17781721, 8551164, 9017832 | Pexels contributors | Pexels License (illustrative stock) |
+| Music | Itty Bitty 8 Bit | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Itty Bitty 8 Bit" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Android Authority 2026-11-27 "YouTube's latest mobile redesign lets you like videos without opening them"; Digital Trends 2026-11-28.
