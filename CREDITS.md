@@ -1146,3 +1146,26 @@ Facts: Reuters via CNBC 2026-11-28 "Musk says Google wants to rent more computin
 |---|---|---|---|---|
 | 1200-final.jpg | https://commons.wikimedia.org/wiki/File:Secured_laptop.jpg | Richard Nowell | CC BY-SA 4.0 | 2022-10-22 |
 Facts: Todoist Help "Security incident in November 2026" (updated 2026-11-26); TechCrunch 2026-11-25; 1Password blog 2026-11-25; The Verge 2026-11-25.
+
+## 2026-11-29
+
+### 2026-11-29 7pm: Reel 2026/11/29/2000-final.mp4 (Samsung Recompose found in One UI 9.5 beta code, screen_ui 17.8s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 19898732, 3198273, 7308301, 7610987, 7615864, 7857000 | Pexels contributors | Pexels License (illustrative stock) |
+| Music | Pamgaea | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Pamgaea" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Android Authority APK teardown 2026-11-26; The Verge 2026-11-28.
+
+### 2026-11-29 7pm: Reel 2026/11/29/2115-final.mp4 (Telegram's Durov warns iPhone users on older iOS, glitch_tech 19.4s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 5377683, 5925286, 6278834, 6611949, 7534959, 7822022 | Pexels contributors | Pexels License (illustrative stock) |
+| Music | Raving Energy | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Raving Energy" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Pavel Durov X post 2026-11-27; 9to5Mac 2026-11-28; India Today 2026-11-28.
+
+### 2026-11-29 7pm: Reel 2026/11/29/2230-final.mp4 (Anthropic denies Claude was trained to sabotage work, fast_cut_beat 17.7s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 12893579, 18069803, 5377696, 5495899, 5925283, 7989667 | Pexels contributors | Pexels License (illustrative stock) |
+| Music | Take a Chance | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Take a Chance" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: TechCrunch 2026-11-28; Unite.AI; India Today.
