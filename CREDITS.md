@@ -1213,3 +1213,16 @@ Facts: SpaceX NG-25 mission page (10:47 a.m. ET Nov 29, LZ-40 landing T+00:07:38
 | Footage | Pexels videos 8472307, 7055549, 8125750, 7252690, 8141342 | Pexels contributors | Pexels License (illustrative stock; not AWS's apps) |
 | Music | Protofunk | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Protofunk" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: About Amazon "AWS Quick: One AI workspace for work" 2026-11-30; AWS What's New "AWS Quick now includes Quick Docs (Preview)" 2026-11-29; CNBC 2026-11-30; GeekWire 2026-11-30.
+
+### 2026-11-30 7pm: Reel 2026/11/30/2145-final.mp4 (Google says viral account ban was a mistake, expands SMS verification, meme_casual 18.4s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 6623022, 7822022, 6914687, 7362704, 8627749, 4872938 | Pexels contributors | Pexels License (illustrative stock; not the people involved) |
+| Music | Run Amok | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Run Amok" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Google statement on X (@NewsFromGoogle) 2026-11-29 via 9to5Google 2026-11-29; Android Authority; TechRadar; The Verge 2026-11-30.
+
+### 2026-11-30 7pm: FB photo 2026/11/30/0930-final.jpg (Microsoft deprecates Windows Telnet Client)
+| Image | Commons file page | Author | License | Photo date |
+|---|---|---|---|---|
+| 0930-final.jpg | https://commons.wikimedia.org/wiki/File:Three_different_devices_connected_to_a_MUD_via_different_Telnet_Clients.JPG | Aelmon (uploader; "Photo and composition is my work") | CC BY-SA 3.0 | 2014-02-04 |
+Facts: Microsoft Learn "Deprecated features in the Windows client" (Telnet Client, November 2026); The Register 2026-11-30.
