@@ -1199,3 +1199,10 @@ Facts: Jagex/RuneScape "November 28 Downtime" news post + support article 2026-1
 | Footage | Pexels videos 8937986, 10577869, 12894347, 7251759, 8472307, 6930228, 8480291 | Pexels contributors | Pexels License (illustrative stock) |
 | Music | Wallpaper | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Wallpaper" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Los Angeles Times 2026-11-27 "LAUSD blocks Google AI, despite tech giant's move to pressure schools"; AP 2026-11-29; NBC Los Angeles.
+
+### 2026-11-30 11am: Reel 2026/11/30/1630-final.mp4 (Falcon 9 NG-25 Cygnus XL launch + LZ-40 landing, cablgram_clip 25.5s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Official @SpaceX posts https://x.com/SpaceX/status/2127067331356495903 (liftoff) and https://x.com/SpaceX/status/2127069024223703375 (LZ-40 landing), audio muted | SpaceX | Official company footage, credited "Video: SpaceX" |
+| Music | Industrial Revolution | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Industrial Revolution" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: SpaceX NG-25 mission page (10:47 a.m. ET Nov 29, LZ-40 landing T+00:07:38, 9th booster flight); NASA space station blog 2026-11-29 (~11,000 lb, capture ~2:35 a.m. EST Dec 1); Spaceflight Now 2026-11-28/29 (B1096, landed adjacent to pad).
