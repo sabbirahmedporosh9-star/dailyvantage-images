@@ -1206,3 +1206,10 @@ Facts: Los Angeles Times 2026-11-27 "LAUSD blocks Google AI, despite tech giant'
 | Footage | Official @SpaceX posts https://x.com/SpaceX/status/2127067331356495903 (liftoff) and https://x.com/SpaceX/status/2127069024223703375 (LZ-40 landing), audio muted | SpaceX | Official company footage, credited "Video: SpaceX" |
 | Music | Industrial Revolution | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Industrial Revolution" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: SpaceX NG-25 mission page (10:47 a.m. ET Nov 29, LZ-40 landing T+00:07:38, 9th booster flight); NASA space station blog 2026-11-29 (~11,000 lb, capture ~2:35 a.m. EST Dec 1); Spaceflight Now 2026-11-28/29 (B1096, landed adjacent to pad).
+
+### 2026-11-30 3pm: Reel 2026/11/30/1830-final.mp4 (Amazon AWS Quick Docs/Sheets/Slides vs Microsoft Office, countdown_list 19.2s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 8472307, 7055549, 8125750, 7252690, 8141342 | Pexels contributors | Pexels License (illustrative stock; not AWS's apps) |
+| Music | Protofunk | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Protofunk" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: About Amazon "AWS Quick: One AI workspace for work" 2026-11-30; AWS What's New "AWS Quick now includes Quick Docs (Preview)" 2026-11-29; CNBC 2026-11-30; GeekWire 2026-11-30.
