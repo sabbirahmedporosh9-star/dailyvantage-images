@@ -1178,3 +1178,17 @@ Facts: TechCrunch 2026-11-28; Unite.AI; India Today.
 | Footage | Pexels videos 10374888, 17512949, 6974194, 17781721, 8551164, 9017832 | Pexels contributors | Pexels License (illustrative stock) |
 | Music | Itty Bitty 8 Bit | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Itty Bitty 8 Bit" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Android Authority 2026-11-27 "YouTube's latest mobile redesign lets you like videos without opening them"; Digital Trends 2026-11-28.
+
+### 2026-11-30 7am: Reel 2026/11/30/1230-final.mp4 (Samsung first humanoid robot, CES 2027 debut planned, zoom_reveal 19.3s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 6153727, 6450803, 8328142, 6153731, 4468754 | Pexels contributors | Pexels License (illustrative stock; not Samsung's robot) |
+| Music | Voxel Revolution | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Voxel Revolution" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Reuters 2026-11-29 (via Hindustan Times / CNBC TV18); Yonhap 2026-11-29; The Verge.
+
+### 2026-11-30 7am: Reel 2026/11/30/1930-final.mp4 (RuneScape/Jagex breach, change your password, news_ticker 16.6s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 5377683, 9071005, 5925286, 7362704, 8128281, 5377696 | Pexels contributors | Pexels License (illustrative stock) |
+| Music | Sneaky Snitch | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Sneaky Snitch" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Jagex/RuneScape "November 28 Downtime" news post + support article 2026-11-28; The Verge 2026-11-29.
