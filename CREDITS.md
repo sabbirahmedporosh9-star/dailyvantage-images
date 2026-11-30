@@ -1192,3 +1192,10 @@ Facts: Reuters 2026-11-29 (via Hindustan Times / CNBC TV18); Yonhap 2026-11-29; 
 | Footage | Pexels videos 5377683, 9071005, 5925286, 7362704, 8128281, 5377696 | Pexels contributors | Pexels License (illustrative stock) |
 | Music | Sneaky Snitch | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Sneaky Snitch" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Jagex/RuneScape "November 28 Downtime" news post + support article 2026-11-28; The Verge 2026-11-29.
+
+### 2026-11-30 7am: Reel 2026/11/30/2130-final.mp4 (LAUSD blocks Google AI Overviews on student devices, split_screen 18.8s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 8937986, 10577869, 12894347, 7251759, 8472307, 6930228, 8480291 | Pexels contributors | Pexels License (illustrative stock) |
+| Music | Wallpaper | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Wallpaper" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Los Angeles Times 2026-11-27 "LAUSD blocks Google AI, despite tech giant's move to pressure schools"; AP 2026-11-29; NBC Los Angeles.
