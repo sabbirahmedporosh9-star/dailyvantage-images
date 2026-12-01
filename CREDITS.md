@@ -1256,3 +1256,10 @@ Facts: College Board Security Incident Updates page; NPR 2026-11-29; AP 2026-11-
 | Footage | Official @SpaceX posts https://x.com/SpaceX/status/2127257393876566343 (liftoff) and https://x.com/SpaceX/status/2127259535353995654 (OCISLY landing), audio muted | SpaceX | Official company footage, credited "Video: SpaceX" |
 | Music | Ouroboros | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Ouroboros" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: SpaceX USSF-380 mission page (8:22 p.m. PT Nov 29, SLC-4E, 27th booster flight, OCISLY landing T+00:08:25); Spaceflight Now 2026-11-28/29 (B1082, 0422 UTC Nov 30, ~8.5 min landing, Space Data Network satellites); Space.com (2nd leg of Nov 29 doubleheader after NG-25); Vandenberg SFB news 2026-11-29.
+
+### 2026-12-01 3pm: Reel 2026/12/01/2300-final.mp4 (Google Search Services History AI-training opt-out, kinetic_text 18.3s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 6611940, 6611949, 4546853, 13929579, 6781909 | Pexels contributors | Pexels License (illustrative stock; not the people involved) |
+| Music | Funk Game Loop | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Funk Game Loop" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Google blog (The Keyword) 2026-11-30 "We're rolling out a new model training control for Search Services History"; TechCrunch 2026-11-30.
