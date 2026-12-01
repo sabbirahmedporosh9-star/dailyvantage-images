@@ -1226,3 +1226,26 @@ Facts: Google statement on X (@NewsFromGoogle) 2026-11-29 via 9to5Google 2026-11
 |---|---|---|---|---|
 | 0930-final.jpg | https://commons.wikimedia.org/wiki/File:Three_different_devices_connected_to_a_MUD_via_different_Telnet_Clients.JPG | Aelmon (uploader; "Photo and composition is my work") | CC BY-SA 3.0 | 2014-02-04 |
 Facts: Microsoft Learn "Deprecated features in the Windows client" (Telnet Client, November 2026); The Register 2026-11-30.
+
+## 2026-12-01
+
+### 2026-12-01 7am: Reel 2026/12/01/1230-final.mp4 (Anthropic theoretical attack on lattice/post-quantum encryption, glitch_tech 16.1s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 15439747, 18069803, 5377697, 15439746, 12271136 | Pexels contributors | Pexels License (illustrative stock) |
+| Music | Volatile Reaction | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Volatile Reaction" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: AP 2026-11-30; NPR 2026-11-30; CIRG statement 2026-11-30; NBC News 2026-11-30.
+
+### 2026-12-01 7am: Reel 2026/12/01/1930-final.mp4 (Apple news-publisher deals for Siri AI, screen_ui 18.0s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 6278834, 10319603, 19162466, 4823889, 5995586, 8246977 | Pexels contributors | Pexels License (illustrative stock; not the people involved) |
+| Music | Digital Lemonade | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Digital Lemonade" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Apple Newsroom 2026-11-30; The Verge 2026-11-30.
+
+### 2026-12-01 7am: Reel 2026/12/01/2130-final.mp4 (College Board AI-assisted breach, CSS Profile offline, fast_cut_beat 15.1s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 5377696, 10374892, 19532053, 6963412, 5528007, 7652166, 6331006 | Pexels contributors | Pexels License (illustrative stock; not the people involved) |
+| Music | Severe Tire Damage | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Severe Tire Damage" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: College Board Security Incident Updates page; NPR 2026-11-29; AP 2026-11-30; The Verge 2026-11-30.
