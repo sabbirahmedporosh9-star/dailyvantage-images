@@ -1264,6 +1264,13 @@ Facts: SpaceX USSF-380 mission page (8:22 p.m. PT Nov 29, SLC-4E, 27th booster f
 | Music | Funk Game Loop | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Funk Game Loop" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Google blog (The Keyword) 2026-11-30 "We're rolling out a new model training control for Search Services History"; TechCrunch 2026-11-30.
 
+### 2026-12-01 9pm: Reel 2026/12/01/2140-final.mp4 (YouTube Recap 2026 adds trivia, six-year scrapbook, top-fan status, zoom_reveal 17.7s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 17781721, 10374888, 7226924, 17811915, 8757833, 15689211, 7218042 | Pexels contributors | Pexels License (illustrative stock; not the people involved) |
+| Music | Pinball Spring | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Pinball Spring" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: YouTube Blog 2026-12-01 "Your YouTube Recap 2026 is here"; TechCrunch 2026-12-01.
+
 ## 2026-12-02
 
 ### 2026-12-01 7pm: Reel 2026/12/02/1230-final.mp4 (World Cup was English Wikipedia's No. 2 most-read article of 2026, split_screen 17.9s)
