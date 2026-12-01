@@ -1263,3 +1263,12 @@ Facts: SpaceX USSF-380 mission page (8:22 p.m. PT Nov 29, SLC-4E, 27th booster f
 | Footage | Pexels videos 6611940, 6611949, 4546853, 13929579, 6781909 | Pexels contributors | Pexels License (illustrative stock; not the people involved) |
 | Music | Funk Game Loop | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Funk Game Loop" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Google blog (The Keyword) 2026-11-30 "We're rolling out a new model training control for Search Services History"; TechCrunch 2026-11-30.
+
+## 2026-12-02
+
+### 2026-12-01 7pm: Reel 2026/12/02/1230-final.mp4 (World Cup was English Wikipedia's No. 2 most-read article of 2026, split_screen 17.9s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 9374370, 7597955, 10329081, 8136220, 18999864, 10374892, 16265185 | Pexels contributors | Pexels License (illustrative stock; not the people or matches involved) |
+| Music | Cut and Run | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Cut and Run" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Wikimedia Foundation 2026-12-01 "Wikipedia's most-read articles of 2026" (English Wikipedia, 1 Jan - 9 Nov 2026 data); The Verge 2026-12-01.
