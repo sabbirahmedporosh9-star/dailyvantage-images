@@ -1314,3 +1314,5 @@ Facts: Berkshire Hathaway press release 2026-12-01 (https://www.berkshirehathawa
 | Footage 0:26-0:55 (narration muted, end card cut) | https://x.com/Space_Station/status/2127704583623348255 (NASA ISS account) | NASA | Public domain (NASA media; no endorsement implied) |
 | Music | Floating Cities | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Floating Cities" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: NASA space station blog 2026-12-01 (https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/).
+
+| 2026/12/02/1830-final.mp4 | Reel: Samsung Heavy floating data center (fast_cut_beat) | Pexels 6176959, 12271136, 19743159, 5377697, 13453136, 11429225 | Pexels License | Music: Voxel Revolution - Kevin MacLeod (incompetech.com), CC BY 4.0 |
