@@ -1279,3 +1279,23 @@ Facts: YouTube Blog 2026-12-01 "Your YouTube Recap 2026 is here"; TechCrunch 202
 | Footage | Pexels videos 9374370, 7597955, 10329081, 8136220, 18999864, 10374892, 16265185 | Pexels contributors | Pexels License (illustrative stock; not the people or matches involved) |
 | Music | Cut and Run | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Cut and Run" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Wikimedia Foundation 2026-12-01 "Wikipedia's most-read articles of 2026" (English Wikipedia, 1 Jan - 9 Nov 2026 data); The Verge 2026-12-01.
+
+### 2026-12-02 7am: Reel 2026/12/02/1930-final.mp4 (Bankrupt Character.AI's user chats up for sale, news_ticker 19.3s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 6586070, 7279035, 15439746, 18069700, 5637306, 6611951 | Pexels contributors | Pexels License (illustrative stock; not Character.AI users, staff or the court) |
+| Music | Hitman | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Hitman" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: TechCrunch 2026-12-01; California AG press release (42-AG coalition); coalition objection Doc 219 (sale hearing Dec 3-4); The Verge.
+
+### 2026-12-02 7am: Reel 2026/12/02/2130-final.mp4 (Meta's IRL local-events app, meme_casual 18.2s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 7482680, 13641378, 8540540, 19314584, 9613899, 7269154 | Pexels contributors | Pexels License (illustrative stock; not Meta's app or users) |
+| Music | Enter the Party | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Enter the Party" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: TechCrunch 2026-12-01; App Store listing "IRL: Discover local events" (Meta Platforms, Inc.); The Verge, 9to5Mac, MacRumors.
+
+### 2026-12-02 7am: FB photo 2026/12/02/1700-final.jpg (Disney+ and Hulu officially merge into one app)
+| Image | Source | Author | License |
+|---|---|---|---|
+| 1700-final.jpg | https://www.pexels.com/photo/controlling-entertainment-devices-in-a-cozy-room-29148795/ | Jakub Zerdzicki | Pexels License |
+Facts: The Walt Disney Company newsroom 2026-12-01; TechCrunch 2026-12-01; MacRumors 2026-12-01.
