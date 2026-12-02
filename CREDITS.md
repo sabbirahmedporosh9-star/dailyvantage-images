@@ -1299,3 +1299,11 @@ Facts: TechCrunch 2026-12-01; App Store listing "IRL: Discover local events" (Me
 |---|---|---|---|
 | 1700-final.jpg | https://www.pexels.com/photo/controlling-entertainment-devices-in-a-cozy-room-29148795/ | Jakub Zerdzicki | Pexels License |
 Facts: The Walt Disney Company newsroom 2026-12-01; TechCrunch 2026-12-01; MacRumors 2026-12-01.
+
+### 2026-12-02 breaking: FB photo 2026/12/02/0930-final.jpg + IG Reel 2026/12/02/0930-warren-buffett-reel.mp4 (Warren Buffett dies at 96; countdown_list 13.1s)
+| Item | Source | Author | License | Photo date |
+|---|---|---|---|---|
+| 0930-final.jpg; Reel photo 1 | https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg | USA International Trade Administration | Public domain (US government work) | 2015-04-17 |
+| Reel photo 2 | https://commons.wikimedia.org/wiki/File:Warren_Buffett_KU_Visit.jpg | Mark Hirschey | CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/) | 2005-05-06 |
+| Music (Reel) | Dreamy Flashback | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Dreamy Flashback" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) | |
+Facts: Berkshire Hathaway press release 2026-12-01 (https://www.berkshirehathaway.com/dec0126.pdf) incl. Greg Abel tribute; AP.
