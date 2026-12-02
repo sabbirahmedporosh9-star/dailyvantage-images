@@ -1316,3 +1316,5 @@ Facts: Berkshire Hathaway press release 2026-12-01 (https://www.berkshirehathawa
 Facts: NASA space station blog 2026-12-01 (https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/).
 
 | 2026/12/02/1830-final.mp4 | Reel: Samsung Heavy floating data center (fast_cut_beat) | Pexels 6176959, 12271136, 19743159, 5377697, 13453136, 11429225 | Pexels License | Music: Voxel Revolution - Kevin MacLeod (incompetech.com), CC BY 4.0 |
+| 2026/12/02/2230-final.mp4 | Reel: UK AISI Zero Energy cyber range solved by GPT-6.2 Astra (glitch_tech) | Pexels 5377775, 5925286, 8347239, 5377696, 5377694 | Pexels License | Music: Raving Energy - Kevin MacLeod (incompetech.com), CC BY 4.0 |
+| 2026/12/02/2330-final.jpg | FB photo: parents' class action vs Google over Gemini in schools | Max Fischer / Pexels (https://www.pexels.com/photo/a-children-looking-the-laptop-5212687/) | Pexels License | |
