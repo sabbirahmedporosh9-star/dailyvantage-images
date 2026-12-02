@@ -1307,3 +1307,10 @@ Facts: The Walt Disney Company newsroom 2026-12-01; TechCrunch 2026-12-01; MacRu
 | Reel photo 2 | https://commons.wikimedia.org/wiki/File:Warren_Buffett_KU_Visit.jpg | Mark Hirschey | CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/) | 2005-05-06 |
 | Music (Reel) | Dreamy Flashback | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Dreamy Flashback" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) | |
 Facts: Berkshire Hathaway press release 2026-12-01 (https://www.berkshirehathaway.com/dec0126.pdf) incl. Greg Abel tribute; AP.
+
+### 2026-12-02 11am: IG + FB Reel 2026/12/02/1630-nasa-cygnus-capture-reel.mp4 (Canadarm2 captures Cygnus XL NG-25; cablgram_clip 29.0s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage 0:26-0:55 (narration muted, end card cut) | https://x.com/Space_Station/status/2127704583623348255 (NASA ISS account) | NASA | Public domain (NASA media; no endorsement implied) |
+| Music | Floating Cities | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Floating Cities" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: NASA space station blog 2026-12-01 (https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/).
