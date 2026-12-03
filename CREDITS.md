@@ -1347,3 +1347,10 @@ Facts: Apple v. Liu, First Amended Complaint, N.D. Cal. 5:26-cv-07078-EJD (Court
 |---|---|---|---|
 | 1000-final.jpg | https://www.pexels.com/photo/man-using-smartphone-with-chat-gpt-16094063/ | Matheus Bertelli | Pexels License |
 Facts: OpenAI 2026-12-02 "Bringing dots to more people in ChatGPT"; OpenAI Help Center; TechCrunch 2026-12-02; The Verge 2026-12-02.
+
+### 2026-12-03 11am: Reel 2026/12/03/1630-final.mp4 (Spotify Wrapped 2026: Bad Bunny No. 1 for a record 5th time, split_screen 17.1s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 8047526, 13641378, 6686334, 8003613, 8628505, 8047700, 6951172 | Pexels contributors | Pexels License (illustrative stock; not Spotify or the artists named) |
+| Music | Protofunk | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Protofunk" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Spotify newsroom 2026-12-02 (2026 Wrapped top lists; Bad Bunny Global Top Artist); AP 2026-12-02; The Verge 2026-12-02; Guinness World Records 2026-12-02.
