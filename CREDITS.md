@@ -1354,3 +1354,10 @@ Facts: OpenAI 2026-12-02 "Bringing dots to more people in ChatGPT"; OpenAI Help 
 | Footage | Pexels videos 8047526, 13641378, 6686334, 8003613, 8628505, 8047700, 6951172 | Pexels contributors | Pexels License (illustrative stock; not Spotify or the artists named) |
 | Music | Protofunk | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Protofunk" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Spotify newsroom 2026-12-02 (2026 Wrapped top lists; Bad Bunny Global Top Artist); AP 2026-12-02; The Verge 2026-12-02; Guinness World Records 2026-12-02.
+
+### 2026-12-03 3pm: Reel 2026/12/03/1830-final.mp4 (Google Gemini 4 Live replies in 0.39s, screen_ui 17.6s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 5995618, 13801240, 10374885, 4546853, 5234890, 8151971, 7252609 | Pexels contributors | Pexels License (illustrative stock; generic UI overlay, not a Google product screen) |
+| Music | Easy Lemon | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Easy Lemon" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Google blog 2026-12-02 "Introducing Gemini 4 Live and Gemini 4 Live Translate"; Ars Technica 2026-12-02; The Verge 2026-12-02; Google DeepMind Gemini 4 Audio model card.
