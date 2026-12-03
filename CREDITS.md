@@ -1368,3 +1368,10 @@ Facts: Google blog 2026-12-02 "Introducing Gemini 4 Live and Gemini 4 Live Trans
 | Footage | Pexels videos 5377697, 10241357 (center-cropped to 9:16), 5925286, 15439747 | Pexels contributors | Pexels License (illustrative stock; not the companies or agencies named) |
 | Music | Exit the Premises | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Exit the Premises" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: CISA/NSA/ONCD joint statement 2026-12-02; NSA press release 2026-12-02; joint company statement (openai.com, anthropic.com) 2026-12-02; The Verge 2026-12-03.
+
+### 2026-12-03 9pm breaking: Reel 2026/12/03/2140-final.mp4 (EU preliminarily finds Meta in DSA breach over scam ads, news_ticker 17.2s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 7534961, 7362704, 6633351, 6613681, 6898096 | Pexels contributors | Pexels License (illustrative stock; not Meta, the Commission or real scam ads) |
+| Music | Industrial Revolution | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Industrial Revolution" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: European Commission press release 2026-12-03; The Guardian 2026-12-03 (Meta response, 159m scam ads figure); Reuters 2026-12-03.
