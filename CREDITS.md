@@ -1318,3 +1318,32 @@ Facts: NASA space station blog 2026-12-01 (https://www.nasa.gov/blogs/spacestati
 | 2026/12/02/1830-final.mp4 | Reel: Samsung Heavy floating data center (fast_cut_beat) | Pexels 6176959, 12271136, 19743159, 5377697, 13453136, 11429225 | Pexels License | Music: Voxel Revolution - Kevin MacLeod (incompetech.com), CC BY 4.0 |
 | 2026/12/02/2230-final.mp4 | Reel: UK AISI Zero Energy cyber range solved by GPT-6.2 Astra (glitch_tech) | Pexels 5377775, 5925286, 8347239, 5377696, 5377694 | Pexels License | Music: Raving Energy - Kevin MacLeod (incompetech.com), CC BY 4.0 |
 | 2026/12/02/2330-final.jpg | FB photo: parents' class action vs Google over Gemini in schools | Max Fischer / Pexels (https://www.pexels.com/photo/a-children-looking-the-laptop-5212687/) | Pexels License | |
+
+## 2026-12-03
+
+### 2026-12-03 7am: Reel 2026/12/03/1230-final.mp4 (Instagram stops recommending unlabeled realistic AI content, zoom_reveal 18.4s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 7345047, 10374888, 9384669, 6115070, 7482042, 17512949 | Pexels contributors | Pexels License (illustrative stock; not Instagram staff or the creators involved) |
+| Music | Bit Shift | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Bit Shift" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Instagram for Creators blog 2026-12-02 "AI content labels on Instagram"; Meta Transparency Center "Transparency for AI-Generated Media" (updated 2026-12-02); The Verge, Engadget, Variety.
+
+### 2026-12-03 7am: Reel 2026/12/03/1930-final.mp4 (Bronx Zoo snow leopard cub Sarka, cablgram_story 24.0s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | WCS Bronx Zoo official press B-roll bz_snow_leopard_cub_09-17-2026.mp4 (linked from the WCS newsroom release 2026-09-30) | Bronx Zoo / Wildlife Conservation Society | Official press B-roll provided for media use; credited "Video: Bronx Zoo / WCS"; original audio muted |
+| Music | Fluffing a Duck | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Fluffing a Duck" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: WCS newsroom 2026-09-30 "Bronx Zoo Debuts New Snow Leopard Cub"; Discover Magazine / Hell Gate (name Sarka = "shark" in Nepali, per WCS).
+
+### 2026-12-03 7am: Reel 2026/12/03/2130-final.mp4 (Apple says OpenAI stole 481 trade secrets, kinetic_text 19.9s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 6177018, 5083053, 8003421, 7610984, 8003614, 7065897 | Pexels contributors | Pexels License (illustrative stock; not Apple, OpenAI, the people named or the court) |
+| Music | Sneaky Snitch | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Sneaky Snitch" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Apple v. Liu, First Amended Complaint, N.D. Cal. 5:26-cv-07078-EJD (CourtListener Doc 220); Bloomberg Law 2026-12-01; The Verge 2026-12-02; Engadget 2026-12-01.
+
+### 2026-12-03 7am: FB photo 2026/12/03/1000-final.jpg (OpenAI dots come to ChatGPT Plus worldwide)
+| Image | Source | Author | License |
+|---|---|---|---|
+| 1000-final.jpg | https://www.pexels.com/photo/man-using-smartphone-with-chat-gpt-16094063/ | Matheus Bertelli | Pexels License |
+Facts: OpenAI 2026-12-02 "Bringing dots to more people in ChatGPT"; OpenAI Help Center; TechCrunch 2026-12-02; The Verge 2026-12-02.
