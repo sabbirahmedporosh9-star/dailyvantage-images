@@ -1413,3 +1413,10 @@ Facts: sunday.ai/blog/beta 2026-12-03 (company claims: 20 homes, 1,860 garments,
 | Footage | Pexels videos 8370540, 8369956, 5716223, 5377697, 5377775, 8370547 | Pexels contributors | Pexels License (illustrative) |
 | Music | Volatile Reaction | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Volatile Reaction" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: BBC 2026-12-04 (14%+ drop since Thursday morning, $50,700 at 08:30 GMT Friday, Bloomberg data; NSA "no immediate and widespread threat"); The Guardian 2026-12-03 ($51,085 low since Sep 2024, market below $2tn, ~$200bn lost in 24h); Reuters 2026-12-03.
+
+### 2026-12-04 7pm: Reel 2026/12/05/0830-final.mp4 (OpenAI revenue stalls at ~$50B annualized, WSJ report; news_ticker 17.4s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 7579943, 8480284, 7579576, 4873110, 8348727, 5377697 | Pexels contributors | Pexels License (illustrative) |
+| Music | Rhinoceros | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Rhinoceros" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: CNBC 2026-12-04 (WSJ report: ~$50B annualized revenue end of November, roughly unchanged from end of September, almost 20% below internal Q4 target; GPT-6.2 muted debut; ads $3B annualized); The Guardian 2026-12-04 (Kospi -5.2%, Nikkei -2.7%; OpenAI spokesperson quote); Reuters via HinduBusinessLine 2026-12-04 (Reuters could not verify the report).
