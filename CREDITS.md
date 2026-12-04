@@ -1399,3 +1399,10 @@ Facts: CBS News 2026-12-03; Kotaku 2026-12-03; The Verge 2026-12-04; gameinforme
 | Footage | Pexels videos 20349219, 20349276 | Pexels contributors | Pexels License (illustrative) |
 | Music | Voltaic | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Voltaic" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: aboutamazon.com 2026-12-03; Blue Origin news 2026-12-03; Reuters 2026-12-03 (grounding, 100 prior launches); Space.com 2026-12-03.
+
+### 2026-12-04 11am: Reel 2026/12/04/1630-final.mp4 (Sunday Robotics Memo folds laundry in Beta homes, cablgram_clip 21.3s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Official Sunday Robotics upload https://x.com/sundayrobotics/status/2128551148751851613 (excerpt 0:27-0:29 + 0:31-0:50; original audio muted) | Sunday Robotics | Official company footage, credited "Video: Sunday Robotics" (standing full-official-footage rule) |
+| Music | Movement Proposition | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Movement Proposition" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: sunday.ai/blog/beta 2026-12-03 (company claims: 20 homes, 1,860 garments, 121 missions, 99.8% task time without teleoperator); Humanoids Daily 2026-12-03 (independent write-up).
