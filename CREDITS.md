@@ -1375,3 +1375,27 @@ Facts: CISA/NSA/ONCD joint statement 2026-12-02; NSA press release 2026-12-02; j
 | Footage | Pexels videos 7534961, 7362704, 6633351, 6613681, 6898096 | Pexels contributors | Pexels License (illustrative stock; not Meta, the Commission or real scam ads) |
 | Music | Industrial Revolution | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Industrial Revolution" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: European Commission press release 2026-12-03; The Guardian 2026-12-03 (Meta response, 159m scam ads figure); Reuters 2026-12-03.
+
+## 2026-12-04
+
+### 2026-12-04 7am: Reel 2026/12/04/1230-final.mp4 (Musk: Cybercab sales partly to win MKBHD bet, meme_casual 15.6s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 7424087, 10145285, 7224308, 4178346, 19598797, 19795331 | Pexels contributors | Pexels License (illustrative stock; not Tesla, the Cybercab or Marques Brownlee) |
+| Music | Monkeys Spinning Monkeys | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Monkeys Spinning Monkeys" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Electrek 2026-12-03; The Verge 2026-12-04 (Musk quote); Electrek 2026-11-15 ($29,990 + $299/month, invite-only, Texas).
+
+### 2026-12-04 7am: Reel 2026/12/04/1930-final.mp4 (Game Informer Vault eBay auction at $100M, fast_cut_beat 15.5s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 8888814, 7986649, 8888600, 5637306, 10599408, 7774955 | Pexels contributors | Pexels License (illustrative stock; not the actual Game Informer Vault) |
+| Music | Pixel Peeker Polka - faster | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Pixel Peeker Polka - faster" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: CBS News 2026-12-03; Kotaku 2026-12-03; The Verge 2026-12-04; gameinformer.com 2026-12-03.
+
+### 2026-12-04 7am: Reel 2026/12/04/2130-final.mp4 (Amazon Leo books 120 New Glenn launches, zoom_reveal 18.0s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Wikimedia Commons "New Glenn launches from Space Launch Complex 36 (949823).webm" (New Glenn launch, Jan 16 2025) | U.S. Space Force | Public domain (US government work); cropped to 9:16 |
+| Footage | Pexels videos 20349219, 20349276 | Pexels contributors | Pexels License (illustrative) |
+| Music | Voltaic | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Voltaic" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: aboutamazon.com 2026-12-03; Blue Origin news 2026-12-03; Reuters 2026-12-03 (grounding, 100 prior launches); Space.com 2026-12-03.
