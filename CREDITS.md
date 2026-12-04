@@ -1406,3 +1406,10 @@ Facts: aboutamazon.com 2026-12-03; Blue Origin news 2026-12-03; Reuters 2026-12-
 | Footage | Official Sunday Robotics upload https://x.com/sundayrobotics/status/2128551148751851613 (excerpt 0:27-0:29 + 0:31-0:50; original audio muted) | Sunday Robotics | Official company footage, credited "Video: Sunday Robotics" (standing full-official-footage rule) |
 | Music | Movement Proposition | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Movement Proposition" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: sunday.ai/blog/beta 2026-12-03 (company claims: 20 homes, 1,860 garments, 121 missions, 99.8% task time without teleoperator); Humanoids Daily 2026-12-03 (independent write-up).
+
+### 2026-12-04 3pm: Reel 2026/12/04/2300-final.mp4 (Bitcoin hits two-year low after encryption warnings, glitch_tech 17.7s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 8370540, 8369956, 5716223, 5377697, 5377775, 8370547 | Pexels contributors | Pexels License (illustrative) |
+| Music | Volatile Reaction | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Volatile Reaction" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: BBC 2026-12-04 (14%+ drop since Thursday morning, $50,700 at 08:30 GMT Friday, Bloomberg data; NSA "no immediate and widespread threat"); The Guardian 2026-12-03 ($51,085 low since Sep 2024, market below $2tn, ~$200bn lost in 24h); Reuters 2026-12-03.
