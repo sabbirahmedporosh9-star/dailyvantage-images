@@ -1441,3 +1441,10 @@ Facts: TSMC press release 2026-12-04 (Fab 5 groundbreaking, South Campus; 40,000
 | Footage | Pexels videos 5310961, 2785222, 8401316, 8471307, 7986033, 6598884 | Pexels contributors | Pexels License (illustrative) |
 | Music | Take a Chance | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Take a Chance" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Omdia press release 2026-12-03 (Fitbit Air 1.1M Q3 2026, screenless 20% of basic bands, ASP $128, bands +2.9% to 56.2M); Android Authority 2026-12-04 (Whoop 0.7M); 9to5Google 2026-12-03.
+
+### 2026-12-05 11am: Reel 2026/12/05/1630-final.mp4 (SpaceX MDA CHORUS launch + LZ-40 landing, cablgram_clip 24.2s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Official @SpaceX X posts 2128835783201001503 (liftoff, used 0:09-0:19.4) + 2128837675452862937 (LZ-40 landing, used 0:00-0:13.8), audio muted | SpaceX | Official company footage, credited "Video: SpaceX" (no endorsement implied) |
+| Music | Pamgaea | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Pamgaea" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: SpaceX mission page (mdachorus, Dec 4 7:55 a.m. ET, SLC-40, 15th flight, LZ-40); Spaceflight Now 2026-12-04 (five craft, ~7.5 min landing a few hundred feet from pad, radar through clouds/darkness); ICEYE PR 2026-12-04; Space.com.
