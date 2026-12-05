@@ -1448,3 +1448,10 @@ Facts: Omdia press release 2026-12-03 (Fitbit Air 1.1M Q3 2026, screenless 20% o
 | Footage | Official @SpaceX X posts 2128835783201001503 (liftoff, used 0:09-0:19.4) + 2128837675452862937 (LZ-40 landing, used 0:00-0:13.8), audio muted | SpaceX | Official company footage, credited "Video: SpaceX" (no endorsement implied) |
 | Music | Pamgaea | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Pamgaea" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: SpaceX mission page (mdachorus, Dec 4 7:55 a.m. ET, SLC-40, 15th flight, LZ-40); Spaceflight Now 2026-12-04 (five craft, ~7.5 min landing a few hundred feet from pad, radar through clouds/darkness); ICEYE PR 2026-12-04; Space.com.
+
+### 2026-12-05 3pm: Reel 2026/12/05/1830-final.mp4 (DoorDash breach via automated AI tools, screen_ui 17.9s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 13441336, 5377697, 6331006, 12893579, 7362700, 6868382, 13441334 | Pexels contributors | Pexels License (illustrative) |
+| Music | Cut and Run | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Cut and Run" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: DoorDash Help Center incident page (automated AI tools; contact info; no passwords/full bank/payment card info); BleepingComputer 2026-12-03 (probed Oct 22 - Nov 25); SecurityWeek 2026-12-04 (US, Australia, Canada, New Zealand); The Verge 2026-12-04. Generic UI overlay, not DoorDash's interface.
