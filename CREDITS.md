@@ -1420,3 +1420,24 @@ Facts: BBC 2026-12-04 (14%+ drop since Thursday morning, $50,700 at 08:30 GMT Fr
 | Footage | Pexels videos 7579943, 8480284, 7579576, 4873110, 8348727, 5377697 | Pexels contributors | Pexels License (illustrative) |
 | Music | Rhinoceros | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Rhinoceros" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: CNBC 2026-12-04 (WSJ report: ~$50B annualized revenue end of November, roughly unchanged from end of September, almost 20% below internal Q4 target; GPT-6.2 muted debut; ads $3B annualized); The Guardian 2026-12-04 (Kospi -5.2%, Nikkei -2.7%; OpenAI spokesperson quote); Reuters via HinduBusinessLine 2026-12-04 (Reuters could not verify the report).
+
+### 2026-12-05 7am: Reel 2026/12/05/1230-final.mp4 (YouTube cuts fully AI songs from subscription payouts, kinetic_text 19.6s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 8134927, 12330935, 4985250, 9130470, 8197877, 6868305, 7815137 | Pexels contributors | Pexels License (illustrative) |
+| Music | Newer Wave | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Newer Wave" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: YouTube Blog 2026-12-04 (fully AI tracks excluded from subscription payouts; singing-voice likeness detection; AI labels; human-first recommendations); Variety 2026-12-04 (150M+ Premium/Music subscribers per YouTube in October).
+
+### 2026-12-05 7am: Reel 2026/12/05/1930-final.mp4 (TSMC adds $100B, US total $365B, countdown_list 16.3s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 8381713, 6755168, 12026848, 9244193, 6755162 | Pexels contributors | Pexels License (illustrative) |
+| Music | Galactic Rap | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Galactic Rap" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: TSMC press release 2026-12-04 (Fab 5 groundbreaking, South Campus; 40,000+ construction, 18,000+ on-site, 20,000+ indirect jobs); Reuters 2026-12-04 (+$100B, $365B total, 12 fab/packaging facilities + R&D center, $12B in 2020); TechCrunch 2026-12-04.
+
+### 2026-12-05 7am: Reel 2026/12/05/2130-final.mp4 (Fitbit Air tops screenless bands, beats Whoop, split_screen 15.8s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 5310961, 2785222, 8401316, 8471307, 7986033, 6598884 | Pexels contributors | Pexels License (illustrative) |
+| Music | Take a Chance | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Take a Chance" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Omdia press release 2026-12-03 (Fitbit Air 1.1M Q3 2026, screenless 20% of basic bands, ASP $128, bands +2.9% to 56.2M); Android Authority 2026-12-04 (Whoop 0.7M); 9to5Google 2026-12-03.
