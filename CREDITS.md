@@ -1455,3 +1455,10 @@ Facts: SpaceX mission page (mdachorus, Dec 4 7:55 a.m. ET, SLC-40, 15th flight, 
 | Footage | Pexels videos 13441336, 5377697, 6331006, 12893579, 7362700, 6868382, 13441334 | Pexels contributors | Pexels License (illustrative) |
 | Music | Cut and Run | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Cut and Run" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: DoorDash Help Center incident page (automated AI tools; contact info; no passwords/full bank/payment card info); BleepingComputer 2026-12-03 (probed Oct 22 - Nov 25); SecurityWeek 2026-12-04 (US, Australia, Canada, New Zealand); The Verge 2026-12-04. Generic UI overlay, not DoorDash's interface.
+
+### 2026-12-05 7pm: Reel 2026/12/05/2245-final.mp4 (Yo, the app that only sends "yo", is back, meme_casual 16.8s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 7822022, 13929702, 7279035, 7330823, 10374885, 8136136, 17808312, 7362704 | Pexels contributors | Pexels License (illustrative) |
+| Music | Funky Chunk | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Funky Chunk" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: TechCrunch 2026-12-04 2:22 PM PST (Sarah Perez: Yo raised over $1M in 2014, shut down two years later; reboot YoAgain by developer Christopher Eller; Signal Protocol E2E, open source, no phone number, Android in beta); iThinkDiff 2026-12-05 (shut down 2016, blessing of creator Or Arbel, free on App Store, iOS 26+, Android beta on Google Play/F-Droid). Generic phone footage, not Yo's interface.
