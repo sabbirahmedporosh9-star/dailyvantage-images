@@ -1490,3 +1490,10 @@ Facts: Tom's Hardware 2026-12-05 (Mehrotra quote at UBS conference; data center 
 | Footage | SpaceX official posts on X: https://x.com/SpaceX/status/2129320147798397082 (liftoff), https://x.com/SpaceX/status/2129322881859604679 (landing) | SpaceX | Official press footage, credited "Video: SpaceX"; original audio muted |
 | Music | Severe Tire Damage | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Severe Tire Damage" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: SpaceX mission page (Dec 5 1:00 p.m. PT, SLC-4E, 21st flight of the booster, OCISLY droneship landing); NRO press release 2026-12-05 (16th proliferated architecture mission, largest satellite constellation in U.S. government history); Spaceflight Now 2026-12-05 (B1088, landed ~8.5 min after launch).
+
+### 2026-12-06 3pm: Reel 2026/12/06/1815-final.mp4 (Foxconn record November revenue, countdown_list 18.2s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 20267649, 1085656, 6278834, 7947464 | Pexels contributors | Pexels License (illustrative) |
+| Music | Digital Lemonade | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Digital Lemonade" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Focus Taiwan (CNA) 2026-12-05 (Nov sales NT$1.26 trillion / US$38.1B, +49.33% YoY, record for November, -3.40% vs October; all four divisions up YoY; cloud/networking AI demand; 11-month NT$10.24 trillion, +41.44%); Investing.com 2026-12-05 (US$38.2B; 11 months ~US$309.8B, +41.4%; cloud and networking strongest).
