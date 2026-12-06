@@ -1497,3 +1497,17 @@ Facts: SpaceX mission page (Dec 5 1:00 p.m. PT, SLC-4E, 21st flight of the boost
 | Footage | Pexels videos 20267649, 1085656, 6278834, 7947464 | Pexels contributors | Pexels License (illustrative) |
 | Music | Digital Lemonade | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Digital Lemonade" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Focus Taiwan (CNA) 2026-12-05 (Nov sales NT$1.26 trillion / US$38.1B, +49.33% YoY, record for November, -3.40% vs October; all four divisions up YoY; cloud/networking AI demand; 11-month NT$10.24 trillion, +41.44%); Investing.com 2026-12-05 (US$38.2B; 11 months ~US$309.8B, +41.4%; cloud and networking strongest).
+
+### 2026-12-06 7pm: Reel 2026/12/06/2100-final.mp4 (Commodore Mobile phone service + Callback 8020 flip phone, meme_casual 17.7s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 12271136, 16657124, 6611951, 4547604, 10405280, 17512949, 9460165 | Pexels contributors | Pexels License (illustrative) |
+| Music | Itty Bitty 8 Bit | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Itty Bitty 8 Bit" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Commodore press release 2026-12-04 (Commodore Mobile live in US and UK; Callback plans from $10/month for 1 GB in the US, £8/month for 3 GB in the UK; Callback from $399; browsers and social media blocked at system level; Signal/WhatsApp/maps compatible; first deliveries by December 8; Germany and France Q1 2027; service provided by Gigs); The Verge 2026-12-04 ($10/month 1GB plan, $399 Callback now shipping).
+
+### 2026-12-06 7pm: Reel 2026/12/07/0830-final.mp4 (Fortnite Infinite: winning no longer ends the match, kinetic_text 18.2s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 7915042, 8128031, 7774741, 9071003, 7915053, 9071217, 7915046 | Pexels contributors | Pexels License (illustrative; no Fortnite footage) |
+| Music | Enter the Party | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Enter the Party" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Epic Games / fortnite.com news + v44.00 update notes (2026-12-05: win a Battle Royale match to become an Infinite and drop into a live match with your winning loadout; shockwave unlocks Infinite Rarity weapons; Barrier Bay map; first-ever Battle Royale First-Person Zero Build LTM; Mjolnir sealed until the first player reaches 22 wins in a row as an Infinite); The Verge 2026-12-05 (Jay Peters).
