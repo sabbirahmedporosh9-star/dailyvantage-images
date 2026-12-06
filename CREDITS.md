@@ -1462,3 +1462,24 @@ Facts: DoorDash Help Center incident page (automated AI tools; contact info; no 
 | Footage | Pexels videos 7822022, 13929702, 7279035, 7330823, 10374885, 8136136, 17808312, 7362704 | Pexels contributors | Pexels License (illustrative) |
 | Music | Funky Chunk | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Funky Chunk" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: TechCrunch 2026-12-04 2:22 PM PST (Sarah Perez: Yo raised over $1M in 2014, shut down two years later; reboot YoAgain by developer Christopher Eller; Signal Protocol E2E, open source, no phone number, Android in beta); iThinkDiff 2026-12-05 (shut down 2016, blessing of creator Or Arbel, free on App Store, iOS 26+, Android beta on Google Play/F-Droid). Generic phone footage, not Yo's interface.
+
+### 2026-12-06 7am: Reel 2026/12/06/1230-final.mp4 (Drake's Fortnite concert draws 19M+ players, fast_cut_beat 17.9s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 7914811, 9071005, 8128417, 7914798, 8128024, 8128342, 8128352 | Pexels contributors | Pexels License (illustrative) |
+| Music | Raving Energy | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Raving Energy" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Variety 2026-12-05 4:43pm PT (19M+ players, largest live event in Fortnite history and largest digital concert globally, per Epic); Billboard 2026-12-05 (19M+ concurrent; Captain X reveal; billed as "my first show in 3 years"); Polygon 2026-12-05 (previous record 14.3M; Fortnite.gg 19.4M). Generic gaming footage, no Epic/Drake imagery.
+
+### 2026-12-06 7am: Reel 2026/12/06/1930-final.mp4 (OpenAI + Anthropic: AI found weaknesses in internet cryptography, glitch_tech 18.4s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 5377697, 6331338, 5925286, 5377775, 6331006, 5925283, 6331097 | Pexels contributors | Pexels License (illustrative) |
+| Music | Bit Shift | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Bit Shift" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: TechCrunch 2026-12-05 12:22pm PST (joint statement: weaknesses in underlying math, always existed, not an immediate threat; restricted access, methods not published; support faster post-quantum move); AP 2026-12-05 (unreleased models found weaknesses separately).
+
+### 2026-12-06 7am: Reel 2026/12/06/2130-final.mp4 (Micron "pretty much out of mobile NAND", zoom_reveal 17.9s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 10374888, 6755168, 7423951, 7610987, 6755162, 17808481, 6754831 | Pexels contributors | Pexels License (illustrative) |
+| Music | Voxel Revolution | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Voxel Revolution" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Tom's Hardware 2026-12-05 (Mehrotra quote at UBS conference; data center SSD focus; keeps LPDDR5X/LPDDR6); AppleInsider 2026-12-05 (global memory crisis, one fewer supplier).
