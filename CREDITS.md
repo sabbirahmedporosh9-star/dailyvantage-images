@@ -1483,3 +1483,10 @@ Facts: TechCrunch 2026-12-05 12:22pm PST (joint statement: weaknesses in underly
 | Footage | Pexels videos 10374888, 6755168, 7423951, 7610987, 6755162, 17808481, 6754831 | Pexels contributors | Pexels License (illustrative) |
 | Music | Voxel Revolution | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Voxel Revolution" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Tom's Hardware 2026-12-05 (Mehrotra quote at UBS conference; data center SSD focus; keeps LPDDR5X/LPDDR6); AppleInsider 2026-12-05 (global memory crisis, one fewer supplier).
+
+### 2026-12-06 11am: Reel 2026/12/06/1630-final.mp4 (SpaceX NROL-132: booster's 21st flight + droneship landing, cablgram_clip 26.8s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | SpaceX official posts on X: https://x.com/SpaceX/status/2129320147798397082 (liftoff), https://x.com/SpaceX/status/2129322881859604679 (landing) | SpaceX | Official press footage, credited "Video: SpaceX"; original audio muted |
+| Music | Severe Tire Damage | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Severe Tire Damage" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: SpaceX mission page (Dec 5 1:00 p.m. PT, SLC-4E, 21st flight of the booster, OCISLY droneship landing); NRO press release 2026-12-05 (16th proliferated architecture mission, largest satellite constellation in U.S. government history); Spaceflight Now 2026-12-05 (B1088, landed ~8.5 min after launch).
