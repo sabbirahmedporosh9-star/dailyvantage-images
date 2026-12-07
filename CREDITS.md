@@ -1511,3 +1511,24 @@ Facts: Commodore press release 2026-12-04 (Commodore Mobile live in US and UK; C
 | Footage | Pexels videos 7915042, 8128031, 7774741, 9071003, 7915053, 9071217, 7915046 | Pexels contributors | Pexels License (illustrative; no Fortnite footage) |
 | Music | Enter the Party | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Enter the Party" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Epic Games / fortnite.com news + v44.00 update notes (2026-12-05: win a Battle Royale match to become an Infinite and drop into a live match with your winning loadout; shockwave unlocks Infinite Rarity weapons; Barrier Bay map; first-ever Battle Royale First-Person Zero Build LTM; Mjolnir sealed until the first player reaches 22 wins in a row as an Infinite); The Verge 2026-12-05 (Jay Peters).
+
+### 2026-12-07 7am: Reel 2026/12/07/1230-final.mp4 (US stocks move to 23/5 trading, news_ticker 16.8s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 6799742, 19332990, 8480284, 7989855, 11458184, 6799748, 7247871, 5725454 | Pexels contributors | Pexels License (illustrative) |
+| Music | Run Amok | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Run Amok" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Nasdaq Equity Trader Alert #2026-77 (2026-12-04: from Sunday Dec 6, 2026 Nasdaq trades US equities 23 hours a day, 5 days a week; starts 9 p.m. Sunday, ends 8 p.m. Friday ET; 1-hour industry-wide pause 8-9 p.m. daily); CNBC 2026-12-06 (Nasdaq and NYSE Arca begin 23/5 trading Sunday 9 p.m. ET; pressure from 24/7 crypto; analysts warn overnight liquidity likely thinner).
+
+### 2026-12-07 7am: Reel 2026/12/07/1930-final.mp4 (Apple exploring mushroom-based leather-like material to replace TechWoven, split_screen 18.3s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 16407857, 19473590, 6624858, 6132606, 6653243, 7583542, 6660938 | Pexels contributors | Pexels License (illustrative; no Apple product footage) |
+| Music | Funk Game Loop | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Funk Game Loop" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Bloomberg Power On (Mark Gurman) 2026-12-06 as reported by MacRumors 2026-12-06 (early stages of exploring a mycelium-based TechWoven replacement that "feels a lot more like real leather", "more durable", "less prone to deterioration"; too early to tell if it ships; Apple stopped leather accessories in 2023) and 9to5Mac 2026-12-06 (targeting iPhone cases first; far from mass production).
+
+### 2026-12-07 7am: Reel 2026/12/07/2130-final.mp4 (Etsy sellers close shops over AI-training terms, screen_ui 18.1s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 9363591, 6342199, 5008935, 6342201, 9733033, 6347120, 8157124 | Pexels contributors | Pexels License (illustrative; generic UI, not Etsy's) |
+| Music | Wallpaper | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Wallpaper" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: The Guardian 2026-12-06 (Nicola Davis, Zoe Wood: new Etsy terms in force 16 December give Etsy and third-party partners licence to use seller content to "develop, train, test and improve artificial intelligence and machine-learning technologies"; sellers incl. War and Peas creators closing shops, calling it a "stab in the back"; Etsy: "We won't use your content to train AI models designed to replace your creativity, or to create copycat versions of the items you sell on Etsy"; uses include promoting items, seller tools, fraud detection; 5.8 million sellers); Fortune 2026-12-01 (sellers leaving over AI terms).
