@@ -1554,3 +1554,10 @@ Facts: BBC Verify 2026-12-06 (Thomas Copeland, Alison Benjamin): 4,902 Manhattan
 | Footage | Pexels videos 8003613, 12330935, 6586070, 8114935, 6686334, 4985363, 8047526 | Pexels contributors | Pexels License (illustrative; not the artists or apps named) |
 | Music | Hitman | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Hitman" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: The Guardian 2026-12-07 (George Francis Lee): leaked record-company report + Guardian checks found AI-generated music with millions of plays unlabelled on Spotify, Apple Music, YouTube, Deezer and Tidal; Spotify does not label "AI personas" unless users may believe they are human; YouTube updated the flagged tracks; Apple is notifying partners to add AI tags. TechCrunch 2026-11-24 / Tidal: fully AI-generated tracks removed from Dec 9; 43% of tracks uploaded in the past 90 days were AI-generated.
+
+### 2026-12-07 7pm: Reel 2026/12/08/0830-final.mp4 (Blue Origin raises $10B+ at $140B+ valuation, zoom_reveal 17.9s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 854262, 20349219, 7947464, 7413780, 8141297 | Pexels contributors | Pexels License (illustrative; not Blue Origin rockets or people) |
+| Music | Ouroboros | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Ouroboros" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Blue Origin news 2026-12-07 (raised more than $10B in first external round, Series A, valuation more than $140B; led by Coatue and Jeff Bezos; Amazon, NVIDIA and OpenAI joined; capital for high-cadence New Glenn launches and TeraWave / Project Sunrise constellations). Reuters (Joey Roulette) 2026-12-07: first time outside investors bought a stake since founding in 2000; eyeing multiple weekly New Glenn flights by the end of the decade.
