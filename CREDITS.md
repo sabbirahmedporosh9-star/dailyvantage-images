@@ -1547,3 +1547,10 @@ Facts: SpaceX post 2026-12-06 (full-duration six-engine static fire with Starshi
 | Footage | Pexels videos 5829165, 6335717, 7646611, 4553294, 7347597, 7316029, 8814190, 7065902, 7226844 | Pexels contributors | Pexels License (illustrative; not the listed apartments) |
 | Music | Sneaky Snitch | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Sneaky Snitch" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: BBC Verify 2026-12-06 (Thomas Copeland, Alison Benjamin): 4,902 Manhattan StreetEasy rental listings collected 4 Nov, first three images each checked for Google/OpenAI SynthID watermarks; 1,428 (29%) had at least one watermarked photo; 42% of 540 agents with live Manhattan listings used AI on an image in at least one listing; renters describe smaller rooms, missing doors, changed layouts; "housefishing" also reported in London, Barcelona, Singapore, Auckland; StreetEasy "expects listings to accurately represent a home". Context: Realtor.com / Business Insider on NYC disclosure proposal.
+
+### 2026-12-07 7pm: Reel 2026/12/07/2245-final.mp4 (AI music left unlabelled on major streaming platforms, countdown_list 19.3s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 8003613, 12330935, 6586070, 8114935, 6686334, 4985363, 8047526 | Pexels contributors | Pexels License (illustrative; not the artists or apps named) |
+| Music | Hitman | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Hitman" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: The Guardian 2026-12-07 (George Francis Lee): leaked record-company report + Guardian checks found AI-generated music with millions of plays unlabelled on Spotify, Apple Music, YouTube, Deezer and Tidal; Spotify does not label "AI personas" unless users may believe they are human; YouTube updated the flagged tracks; Apple is notifying partners to add AI tags. TechCrunch 2026-11-24 / Tidal: fully AI-generated tracks removed from Dec 9; 43% of tracks uploaded in the past 90 days were AI-generated.
