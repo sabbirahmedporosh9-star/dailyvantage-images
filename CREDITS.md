@@ -1533,3 +1533,10 @@ Facts: Bloomberg Power On (Mark Gurman) 2026-12-06 as reported by MacRumors 2026
 | Music | Wallpaper | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Wallpaper" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: The Guardian 2026-12-06 (Nicola Davis, Zoe Wood: new Etsy terms in force 16 December give Etsy and third-party partners licence to use seller content to "develop, train, test and improve artificial intelligence and machine-learning technologies"; sellers incl. War and Peas creators closing shops, calling it a "stab in the back"; Etsy: "We won't use your content to train AI models designed to replace your creativity, or to create copycat versions of the items you sell on Etsy"; uses include promoting items, seller tools, fraud detection; 5.8 million sellers); Fortune 2026-12-01 (sellers leaving over AI terms).
 | 2026/12/07/0930-final.mp4 (breaking Reel, LG Energy Solution cyberattack) | Pexels videos 5377696, 9790187, 5378129, 9790209, 8720756, 9790183, 9790215 | Pexels contributors | Pexels License | music: Volatile Reaction, Kevin MacLeod (incompetech.com), CC BY 4.0 |
+
+### 2026-12-07 11am: Reel 2026/12/07/1630-final.mp4 (SpaceX Starship Ship 43 full-duration six-engine static fire, cablgram_clip 26.9s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | SpaceX official post on X: https://x.com/SpaceX/status/2129625872361525345 ("Full duration six-engine static fire with Starship 43", 4K) | SpaceX | Official press footage, credited "Video: SpaceX"; original audio muted |
+| Music | Industrial Revolution | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Industrial Revolution" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: SpaceX post 2026-12-06 (full-duration six-engine static fire with Starship 43); NASASpaceflight 2026-12-04 (Ship 43 is the Flight 16 ship, at Massey's for a single-engine and a six-engine static fire) + NSF live stream Dec 5 / Next Spaceflight hardware log (six-engine full-duration static fire at Massey's, Sat Dec 5). No Flight 16 date announced by SpaceX.
