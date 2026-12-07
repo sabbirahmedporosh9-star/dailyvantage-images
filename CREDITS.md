@@ -1561,4 +1561,9 @@ Facts: The Guardian 2026-12-07 (George Francis Lee): leaked record-company repor
 | Footage | Pexels videos 854262, 20349219, 7947464, 7413780, 8141297 | Pexels contributors | Pexels License (illustrative; not Blue Origin rockets or people) |
 | Music | Ouroboros | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Ouroboros" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Blue Origin news 2026-12-07 (raised more than $10B in first external round, Series A, valuation more than $140B; led by Coatue and Jeff Bezos; Amazon, NVIDIA and OpenAI joined; capital for high-cadence New Glenn launches and TeraWave / Project Sunrise constellations). Reuters (Joey Roulette) 2026-12-07: first time outside investors bought a stake since founding in 2000; eyeing multiple weekly New Glenn flights by the end of the decade.
+
+### 2026-12-07 2120 (Tesla-SpaceX breaking, FB photo)
+
+| Image | Commons file page | Author | License | Photo date |
+|---|---|---|---|---|
 | 2026/12/07/2120-final.jpg | https://commons.wikimedia.org/wiki/File:Starship_%26_Moonset.jpg | Hotel Pika | CC BY-SA 2.0 | 2022-03-02 |
