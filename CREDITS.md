@@ -1540,3 +1540,10 @@ Facts: The Guardian 2026-12-06 (Nicola Davis, Zoe Wood: new Etsy terms in force 
 | Footage | SpaceX official post on X: https://x.com/SpaceX/status/2129625872361525345 ("Full duration six-engine static fire with Starship 43", 4K) | SpaceX | Official press footage, credited "Video: SpaceX"; original audio muted |
 | Music | Industrial Revolution | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Industrial Revolution" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: SpaceX post 2026-12-06 (full-duration six-engine static fire with Starship 43); NASASpaceflight 2026-12-04 (Ship 43 is the Flight 16 ship, at Massey's for a single-engine and a six-engine static fire) + NSF live stream Dec 5 / Next Spaceflight hardware log (six-engine full-duration static fire at Massey's, Sat Dec 5). No Flight 16 date announced by SpaceX.
+
+### 2026-12-07 3pm: Reel 2026/12/07/1830-final.mp4 (BBC Verify: AI-edited photos in 29% of Manhattan rental listings, "housefishing", fast_cut_beat 19.4s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 5829165, 6335717, 7646611, 4553294, 7347597, 7316029, 8814190, 7065902, 7226844 | Pexels contributors | Pexels License (illustrative; not the listed apartments) |
+| Music | Sneaky Snitch | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Sneaky Snitch" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: BBC Verify 2026-12-06 (Thomas Copeland, Alison Benjamin): 4,902 Manhattan StreetEasy rental listings collected 4 Nov, first three images each checked for Google/OpenAI SynthID watermarks; 1,428 (29%) had at least one watermarked photo; 42% of 540 agents with live Manhattan listings used AI on an image in at least one listing; renters describe smaller rooms, missing doors, changed layouts; "housefishing" also reported in London, Barcelona, Singapore, Auckland; StreetEasy "expects listings to accurately represent a home". Context: Realtor.com / Business Insider on NYC disclosure proposal.
