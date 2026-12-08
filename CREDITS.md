@@ -1588,3 +1588,10 @@ Facts: The Verge (Emma Roth) 2026-12-07; Bloomberg via Quartz 2026-12-07 (Notion
 | Footage | Pexels videos 34709265, 15437350, 8482189, 36109394, 38986398 | Pexels contributors | Pexels License (illustrative consumer drones; not Wing aircraft) |
 | Music | Voltaic | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Voltaic" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: DoorDash newsroom 2026-12-07 (50 communities across 10 US metros in 2027; new: Houston, Cincinnati, Detroit, Kansas City, Orlando, Phoenix, Philadelphia; 600+ merchants in DFW/Atlanta/Charlotte; average flight under four minutes); The Verge / Axios 2026-12-07.
+
+### 2026-12-08 11am: Reel 2026/12/08/1630-final.mp4 (Neuralink study participant Billy controls an assistive robot arm, cablgram_clip 26.5s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Neuralink official post on X: https://x.com/neuralink/status/2130056273714696468 ("What telepathic robot arm control feels like", 4K) | Neuralink | Official company footage, credited "Video: Neuralink"; original audio muted, burned-in subtitles and investigational-device disclaimer kept |
+| Music | Floating Cities | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Floating Cities" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Neuralink X post 2026-12-07 (US time); on-screen label "Billy, Neuralink Study Participant"; Neuralink LinkedIn (Nov 2026): Billy is a study participant working with Neuralink engineers on telepathic control of a computer, phone and robotic arm; Neuralink devices are investigational and not approved by the FDA. Reel describes only what is shown (Jenga block, fridge drink, cup, microwave).
