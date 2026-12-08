@@ -1595,3 +1595,10 @@ Facts: DoorDash newsroom 2026-12-07 (50 communities across 10 US metros in 2027;
 | Footage | Neuralink official post on X: https://x.com/neuralink/status/2130056273714696468 ("What telepathic robot arm control feels like", 4K) | Neuralink | Official company footage, credited "Video: Neuralink"; original audio muted, burned-in subtitles and investigational-device disclaimer kept |
 | Music | Floating Cities | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Floating Cities" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Neuralink X post 2026-12-07 (US time); on-screen label "Billy, Neuralink Study Participant"; Neuralink LinkedIn (Nov 2026): Billy is a study participant working with Neuralink engineers on telepathic control of a computer, phone and robotic arm; Neuralink devices are investigational and not approved by the FDA. Reel describes only what is shown (Jenga block, fridge drink, cup, microwave).
+
+### 2026-12-08 3pm: Reel 2026/12/08/1830-final.mp4 (NOAA "Psychedelic Medusa" jellyfish, filmed Nov 2018, cablgram_clip 27.1s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | NOAA Ocean Exploration official YouTube upload "Océano Profundo 2018: Psychedelic Medusa" https://www.youtube.com/watch?v=i6Zd-VetufA | NOAA Office of Ocean Exploration and Research (ROV Deep Discoverer, NOAA Ship Okeanos Explorer) | Public domain (US government work; NOAA Ocean Exploration: all data incl. videos and images are public domain, free to use, share and repurpose). Credited "Video courtesy of NOAA Office of Ocean Exploration and Research"; original audio muted |
+| Music | Dreamy Flashback | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Dreamy Flashback" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: NOAA video description (Crossota millsae, Rhopalonematid jelly, ROV Deep Discoverer, south of La Parguera, SW Puerto Rico, 1,015 m / 3,330 ft, Océano Profundo 2018); video end card November 8, 2018; CNN 2018-11-19; USA Today 2018-11-21. Not new footage: filmed 2018.
