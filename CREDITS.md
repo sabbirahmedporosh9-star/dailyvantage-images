@@ -1616,3 +1616,10 @@ Facts: WhatsApp Blog and Meta Newsroom (Dec 7-8, 2026) "Scam Alert"; The Verge, 
 | Footage | SpaceX official posts on X: https://x.com/SpaceX/status/2129967133912342687 (liftoff) and https://x.com/SpaceX/status/2129969075548016825 (landing) | SpaceX | Official company footage, credited "Video: SpaceX"; original audio muted |
 | Music | Exit the Premises | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Exit the Premises" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: spacex.com/launches/oneweblaunch21 (Mon Dec 7, 2026 7:50 a.m. PT, SLC-4E Vandenberg, 9th flight of booster, landed LZ-4); Spaceflight Now Dec 7 (B1095, 32 OneWeb satellites, landing <8 min after liftoff); Space.com Dec 7.
+
+### 2026-12-08 9pm breaking: Reel 2026/12/08/2140-final.mp4 (Amazon signs Kai Cenat multiyear deal, fast_cut_beat 18.2s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 9071005, 36265959, 7328516, 39701661, 7047591, 5813772, 8128494 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; generic gamers/streaming/TV, not Kai Cenat) |
+| Music | Enter the Party | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Enter the Party" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: CNBC Dec 8, 2026 (Julia Boorstin) and Axios Dec 8, 2026 (Kerry Flynn), "Amazon signs Kai Cenat" multiyear deal.
