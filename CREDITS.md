@@ -1602,3 +1602,17 @@ Facts: Neuralink X post 2026-12-07 (US time); on-screen label "Billy, Neuralink 
 | Footage | NOAA Ocean Exploration official YouTube upload "Océano Profundo 2018: Psychedelic Medusa" https://www.youtube.com/watch?v=i6Zd-VetufA | NOAA Office of Ocean Exploration and Research (ROV Deep Discoverer, NOAA Ship Okeanos Explorer) | Public domain (US government work; NOAA Ocean Exploration: all data incl. videos and images are public domain, free to use, share and repurpose). Credited "Video courtesy of NOAA Office of Ocean Exploration and Research"; original audio muted |
 | Music | Dreamy Flashback | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Dreamy Flashback" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: NOAA video description (Crossota millsae, Rhopalonematid jelly, ROV Deep Discoverer, south of La Parguera, SW Puerto Rico, 1,015 m / 3,330 ft, Océano Profundo 2018); video end card November 8, 2018; CNN 2018-11-19; USA Today 2018-11-21. Not new footage: filmed 2018.
+
+### 2026-12-08 7pm: Reel 2026/12/08/2245-final.mp4 (WhatsApp Scam Alert, glitch_tech 19.0s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 7822022, 9898435, 7279035, 9898442, 4435253 (https://www.pexels.com/video/<id>/) | RDNE Stock project, Ron Lach, MART PRODUCTION, Edmond Dantès | Pexels License (free to use, illustrative; no app UI shown) |
+| Music | Cut and Run | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Cut and Run" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: WhatsApp Blog and Meta Newsroom (Dec 7-8, 2026) "Scam Alert"; The Verge, Engadget, The Hacker News Dec 8, 2026.
+
+### 2026-12-08 7pm: Reel 2026/12/09/0930-final.mp4 (SpaceX OneWeb Launch 21 liftoff + LZ-4 landing, cablgram_clip 22.2s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | SpaceX official posts on X: https://x.com/SpaceX/status/2129967133912342687 (liftoff) and https://x.com/SpaceX/status/2129969075548016825 (landing) | SpaceX | Official company footage, credited "Video: SpaceX"; original audio muted |
+| Music | Exit the Premises | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Exit the Premises" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: spacex.com/launches/oneweblaunch21 (Mon Dec 7, 2026 7:50 a.m. PT, SLC-4E Vandenberg, 9th flight of booster, landed LZ-4); Spaceflight Now Dec 7 (B1095, 32 OneWeb satellites, landing <8 min after liftoff); Space.com Dec 7.
