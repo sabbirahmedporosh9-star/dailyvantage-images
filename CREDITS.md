@@ -1567,3 +1567,24 @@ Facts: Blue Origin news 2026-12-07 (raised more than $10B in first external roun
 | Image | Commons file page | Author | License | Photo date |
 |---|---|---|---|---|
 | 2026/12/07/2120-final.jpg | https://commons.wikimedia.org/wiki/File:Starship_%26_Moonset.jpg | Hotel Pika | CC BY-SA 2.0 | 2022-03-02 |
+
+### 2026-12-08 7am: Reel 2026/12/08/1230-final.mp4 (NYT to acquire Letterboxd for $330M, kinetic_text 18.7s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 7988650, 7233487, 6278834, 7984157, 4292567, 7985883, 7233537 | Pexels contributors | Pexels License (illustrative; not Letterboxd or NYT people) |
+| Music | Pinball Spring | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Pinball Spring" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: The New York Times Company press release 2026-12-07 (agreement to acquire Letterboxd, all-cash $330M, close expected Q1 2027, 35M members, free with paid options, stays in Auckland under current leadership); Tiny Ltd release 2026-12-07; Axios 2026-12-07 (largest since The Athletic, $550M in 2022).
+
+### 2026-12-08 7am: Reel 2026/12/08/1930-final.mp4 (OpenAI/Microsoft/Nvidia/Notion "Interoperable Context", screen_ui 19.2s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 17144481, 18838532, 30739786, 12893567, 35003022, 35402258 | Pexels contributors | Pexels License (illustrative; generic UI, not any company's product) |
+| Music | Protofunk | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Protofunk" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: The Verge (Emma Roth) 2026-12-07; Bloomberg via Quartz 2026-12-07 (Notion launched the effort; letter names MCP, AGENTS.md, Agent Skills, Agent Plugins; conversation histories/memories may stay private).
+
+### 2026-12-08 7am: Reel 2026/12/08/2130-final.mp4 (DoorDash + Wing drone delivery to 7 new metros in 2027, news_ticker 18.0s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 34709265, 15437350, 8482189, 36109394, 38986398 | Pexels contributors | Pexels License (illustrative consumer drones; not Wing aircraft) |
+| Music | Voltaic | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Voltaic" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: DoorDash newsroom 2026-12-07 (50 communities across 10 US metros in 2027; new: Houston, Cincinnati, Detroit, Kansas City, Orlando, Phoenix, Philadelphia; 600+ merchants in DFW/Atlanta/Charlotte; average flight under four minutes); The Verge / Axios 2026-12-07.
