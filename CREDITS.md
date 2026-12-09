@@ -1646,3 +1646,16 @@ Facts: NASA news release Dec 7, 2026 (seven first images, largest >10 billion pi
 | 2200-final.jpg | https://commons.wikimedia.org/wiki/File:M_Perkins.jpg | Melanie Perkins | CC BY-SA 2.0 | 2019-04-05 |
 Facts: Canva Newsroom Dec 8, 2026 "Meet Cora"; TechCrunch Dec 8, 2026.
 | 2026/12/09/0925-final.jpg | https://commons.wikimedia.org/wiki/File:Apple_Store_5th_Avenue_2024.jpg | Seasider53 | CC BY 4.0 | 2024-12-05 |
+
+### 2026-12-09 11am: Reel 2026/12/09/1730-final.mp4 (YouTube likeness detection open to all signed-in users, meme_casual 16.8s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 6278913, 4620889, 7345047, 10145286, 7234088, 7677006 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; generic adults/phones, not YouTube UI) |
+| Music | Funky Chunk | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Funky Chunk" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Engadget Dec 8, 2026 (Karissa Bell; Rene Ritchie update); PPC Land Dec 7, 2026 (Creator Insider Short "New! Likeness Detection on Mobile").
+
+### 2026-12-09 11am: IG carousel 2026/12/09/1530-carousel-*-final.jpg (6 slides: YouTube React live test, ByteDance AI overhaul, Meta Muse Ember 1.1)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Backgrounds | Pexels video stills 17144481, 13929685, 35402258, 30739786, 12893567 | Pexels contributors | Pexels License (illustrative) |
+Facts: Social Samosa Dec 8, 2026 + YouTube test features entry Dec 3, 2026 (React live); Bloomberg Dec 9, 2026 + Caixin Dec 8, 2026 (ByteDance); Meta developer blog "Build with Muse Ember 1.1" + 9to5Mac Dec 8, 2026 (Muse Ember 1.1).
