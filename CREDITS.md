@@ -1659,3 +1659,10 @@ Facts: Engadget Dec 8, 2026 (Karissa Bell; Rene Ritchie update); PPC Land Dec 7,
 |---|---|---|---|
 | Backgrounds | Pexels video stills 17144481, 13929685, 35402258, 30739786, 12893567 | Pexels contributors | Pexels License (illustrative) |
 Facts: Social Samosa Dec 8, 2026 + YouTube test features entry Dec 3, 2026 (React live); Bloomberg Dec 9, 2026 + Caixin Dec 8, 2026 (ByteDance); Meta developer blog "Build with Muse Ember 1.1" + 9to5Mac Dec 8, 2026 (Muse Ember 1.1).
+
+### 2026-12-09 3pm: Reel 2026/12/09/2230-final.mp4 (Claude helps find dwarf planet candidate TESS TNO-2, kinetic_text 19.3s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 40261183, 33315143, 16998437, 37723948, 5377697, 29644226, 14209304, 34459460 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; night skies, coding screens, generic astronomers) |
+| Music | Voxel Revolution | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Voxel Revolution" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Anthropic research post Dec 8, 2026 (Nolan Koblischke, "Using Claude to find a new dwarf planet candidate in public telescope data"); Reuters Dec 8, 2026; Scientific American Dec 8, 2026; Business Insider Dec 8, 2026.
