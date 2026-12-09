@@ -1645,3 +1645,4 @@ Facts: NASA news release Dec 7, 2026 (seven first images, largest >10 billion pi
 |---|---|---|---|---|
 | 2200-final.jpg | https://commons.wikimedia.org/wiki/File:M_Perkins.jpg | Melanie Perkins | CC BY-SA 2.0 | 2019-04-05 |
 Facts: Canva Newsroom Dec 8, 2026 "Meet Cora"; TechCrunch Dec 8, 2026.
+| 2026/12/09/0925-final.jpg | https://commons.wikimedia.org/wiki/File:Apple_Store_5th_Avenue_2024.jpg | Seasider53 | CC BY 4.0 | 2024-12-05 |
