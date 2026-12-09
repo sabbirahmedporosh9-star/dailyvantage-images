@@ -1623,3 +1623,25 @@ Facts: spacex.com/launches/oneweblaunch21 (Mon Dec 7, 2026 7:50 a.m. PT, SLC-4E 
 | Footage | Pexels videos 9071005, 36265959, 7328516, 39701661, 7047591, 5813772, 8128494 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; generic gamers/streaming/TV, not Kai Cenat) |
 | Music | Enter the Party | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Enter the Party" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: CNBC Dec 8, 2026 (Julia Boorstin) and Axios Dec 8, 2026 (Kerry Flynn), "Amazon signs Kai Cenat" multiyear deal.
+
+## 2026-12-09
+
+### 2026-12-09 7am: Reel 2026/12/09/1230-final.mp4 (Google Nano Banana 3 in Gemini, split_screen 17.5s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 40318048, 7610989, 7146675, 37726113, 8005468, 16328807, 7989707 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; generic designers/tablets/laptops, not Google UI) |
+| Music | Newer Wave | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Newer Wave" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: blog.google Dec 8, 2026 (Nano Banana 3 in Gemini app; Introducing Nano Banana 3); The Verge Dec 8, 2026.
+
+### 2026-12-09 7am: Reel 2026/12/09/1930-final.mp4 (NASA Roman Space Telescope first images, zoom_reveal 16.3s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | NASA "Carina Short Vert" and "LMC Short Vert" videos from https://science.nasa.gov/mission/roman-space-telescope/first-images/ (assets.science.nasa.gov first-images) | NASA (Roman mission team, Goddard) | NASA media, US government work, public domain (NASA media guidelines); credited "Video: NASA"; original audio muted; NASA logo/end cards not used |
+| Music | Galactic Rap | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Galactic Rap" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: NASA news release Dec 7, 2026 (seven first images, largest >10 billion pixels, launched Aug. 30); NASA Science first-images page (Carina ~1 billion pixels in 9 hours vs >1 month; LMC 10-15 million stars, 2.5 TB).
+
+### 2026-12-09 7am: Facebook photo 2026/12/09/2200-final.jpg (Canva launches Cora)
+| Image | Commons file page | Author | License | Photo date |
+|---|---|---|---|---|
+| 2200-final.jpg | https://commons.wikimedia.org/wiki/File:M_Perkins.jpg | Melanie Perkins | CC BY-SA 2.0 | 2019-04-05 |
+Facts: Canva Newsroom Dec 8, 2026 "Meet Cora"; TechCrunch Dec 8, 2026.
