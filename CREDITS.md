@@ -1666,3 +1666,19 @@ Facts: Social Samosa Dec 8, 2026 + YouTube test features entry Dec 3, 2026 (Reac
 | Footage | Pexels videos 40261183, 33315143, 16998437, 37723948, 5377697, 29644226, 14209304, 34459460 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; night skies, coding screens, generic astronomers) |
 | Music | Voxel Revolution | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Voxel Revolution" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Anthropic research post Dec 8, 2026 (Nolan Koblischke, "Using Claude to find a new dwarf planet candidate in public telescope data"); Reuters Dec 8, 2026; Scientific American Dec 8, 2026; Business Insider Dec 8, 2026.
+
+## 2026-12-10
+
+### 2026-12-09 7pm: Reel 2026/12/10/1230-final.mp4 (Rocket Lab Neutron landing barge "Return On Investment", cablgram_clip 26.9s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Official Rocket Lab video https://x.com/RocketLab/status/2130068096060907851 (Dec 7, 2026), real barge drone footage only, audio muted, no renders | Rocket Lab | Official company press footage (credited "Video: Rocket Lab") |
+| Music | Ouroboros | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Ouroboros" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Rocket Lab X/YouTube Dec 7, 2026; Rocket Lab / Business Wire release Jul 10, 2025 (400-ft, Bollinger Shipyards, Amelia, Louisiana); Reuters / Ars Technica / SpaceNews Oct 14-15, 2026 (first launch 2027).
+
+### 2026-12-09 7pm: Reel 2026/12/10/1000-final.mp4 (ChatGPT Dots get Dotmail email addresses, news_ticker 15.2s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 6183191, 7841594, 20246505, 14609096, 8134446, 5519762 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; laptops, phone, contracts) |
+| Music | Bit Shift | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Bit Shift" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: MacRumors Dec 8, 2026; 9to5Mac Dec 8, 2026; Android Authority Dec 8, 2026.
