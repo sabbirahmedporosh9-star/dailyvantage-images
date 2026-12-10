@@ -1696,3 +1696,10 @@ Facts: Meta announcement Dec 8, 2026 via MacRumors Dec 9, 2026 and CNBC TV18 Dec
 | Footage | Pexels videos 8328103, 4358810, 8328142, 7679620, 8328144, 17808698 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; generic robot arms, tablets, touchscreen; not Apple hardware) |
 | Music | Rhinoceros | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Rhinoceros" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Bloomberg (Mark Gurman) Dec 8, 2026; MacRumors Dec 8, 2026; 9to5Mac Dec 8, 2026.
+
+### 2026-12-10 11am: Reel 2026/12/10/1530-final.mp4 (WhatsApp sound stickers, screen_ui 17.7s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 5552316, 7482680, 8757836, 7326700, 7817075, 6534946 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; adults using phones; no WhatsApp UI shown) |
+| Music | Fluffing a Duck | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Fluffing a Duck" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: CNBC TV18 Dec 10, 2026; Business Today Dec 10, 2026; WABetaInfo Nov 25 and Nov 29, 2026; GSMArena Nov 25, 2026.
