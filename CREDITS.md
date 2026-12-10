@@ -1682,3 +1682,17 @@ Facts: Rocket Lab X/YouTube Dec 7, 2026; Rocket Lab / Business Wire release Jul 
 | Footage | Pexels videos 6183191, 7841594, 20246505, 14609096, 8134446, 5519762 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; laptops, phone, contracts) |
 | Music | Bit Shift | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Bit Shift" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: MacRumors Dec 8, 2026; 9to5Mac Dec 8, 2026; Android Authority Dec 8, 2026.
+
+### 2026-12-10 7am: Reel 2026/12/10/1930-final.mp4 (Instagram for TV expands to 7 more countries, countdown_list 17.4s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 6576494, 5813772, 7477318, 10374888, 6575900, 7328516 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; TV watching, remotes, phone) |
+| Music | Movement Proposition | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Movement Proposition" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Meta announcement Dec 8, 2026 via MacRumors Dec 9, 2026 and CNBC TV18 Dec 9, 2026.
+
+### 2026-12-10 7am: Reel 2026/12/10/2130-final.mp4 (Apple robotic HomeView 2027 report, glitch_tech 17.4s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 8328103, 4358810, 8328142, 7679620, 8328144, 17808698 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; generic robot arms, tablets, touchscreen; not Apple hardware) |
+| Music | Rhinoceros | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Rhinoceros" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Bloomberg (Mark Gurman) Dec 8, 2026; MacRumors Dec 8, 2026; 9to5Mac Dec 8, 2026.
