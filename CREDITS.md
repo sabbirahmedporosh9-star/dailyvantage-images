@@ -1710,3 +1710,10 @@ Facts: CNBC TV18 Dec 10, 2026; Business Today Dec 10, 2026; WABetaInfo Nov 25 an
 | Footage | Pexels videos 12893568, 5495899, 39425776, 39425771, 6976215, 6336588, 26793261 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; adults typing on laptops, TVs, couple watching TV, water drops; no ChatGPT UI shown) |
 | Music | Wallpaper | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Wallpaper" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: OpenAI "How much water and electricity does AI use?" Dec 9, 2026; CNBC TV18 Dec 10, 2026.
+
+### 2026-12-10 7pm: Reel 2026/12/11/0830-final.mp4 (NASA astronaut Jessica Meir spins a dreidel aboard the ISS, cablgram_clip 21.3s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | https://x.com/Astro_Jessica/status/2130015515120644104 (official post, Dec 7, 2026; 12s, used in full plus slow-motion replays; original audio muted) | NASA / Jessica Meir | NASA astronaut footage, public domain (US government work); credited "Video: NASA / Jessica Meir" |
+| Music | Monkeys Spinning Monkeys | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Monkeys Spinning Monkeys" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Jessica Meir X post Dec 7, 2026; The Times of Israel liveblog Dec 8, 2026; CNBC TV18 Dec 9, 2026; The Jerusalem Post Dec 9, 2026.
