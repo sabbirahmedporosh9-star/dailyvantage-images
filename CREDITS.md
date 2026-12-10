@@ -1703,3 +1703,10 @@ Facts: Bloomberg (Mark Gurman) Dec 8, 2026; MacRumors Dec 8, 2026; 9to5Mac Dec 8
 | Footage | Pexels videos 5552316, 7482680, 8757836, 7326700, 7817075, 6534946 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; adults using phones; no WhatsApp UI shown) |
 | Music | Fluffing a Duck | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Fluffing a Duck" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: CNBC TV18 Dec 10, 2026; Business Today Dec 10, 2026; WABetaInfo Nov 25 and Nov 29, 2026; GSMArena Nov 25, 2026.
+
+### 2026-12-10 3pm: Reel 2026/12/10/1815-final.mp4 (OpenAI ChatGPT energy & water per query, split_screen 15.5s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 12893568, 5495899, 39425776, 39425771, 6976215, 6336588, 26793261 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; adults typing on laptops, TVs, couple watching TV, water drops; no ChatGPT UI shown) |
+| Music | Wallpaper | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Wallpaper" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: OpenAI "How much water and electricity does AI use?" Dec 9, 2026; CNBC TV18 Dec 10, 2026.
