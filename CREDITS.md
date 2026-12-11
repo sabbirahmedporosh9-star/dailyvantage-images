@@ -1752,3 +1752,10 @@ Facts: GameSpot Dec 10, 2026 (winners list); VGC Dec 11, 2026; Gematsu Dec 10, 2
 | Footage | Pexels videos 7226924, 7815137, 9130470, 10145286, 7326651, 7681177 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; adults watching/using phones with headphones; no YouTube footage) |
 | Music | Pixel Peeker Polka - faster | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Pixel Peeker Polka - faster" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Google blog Dec 10, 2026 (blog.google Gemini Transcribe 1); Digital Trends Dec 10, 2026.
+
+### 2026-12-11 breaking: FB photo 2026/12/11/1715-punch-final.jpg and IG Reel 2026/12/11/1720-punch-final.mp4 (Punch the viral monkey has died)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Photo | Wikimedia Commons, File:Punch the Monkey Ichikawa City Zoo 2026 8.png (https://commons.wikimedia.org/wiki/File:Punch_the_Monkey_Ichikawa_City_Zoo_2026_8.png); Reel also uses File:Punch the Monkey Ichikawa City Zoo 2026.png | Daiei Onoguchi | CC BY-SA 4.0 |
+| Music (Reel) | Dreamy Flashback | Kevin MacLeod (incompetech.com) | CC BY 4.0 |
+Facts: The Guardian, Dec 11, 2026 (Justin McCurry); Reuters, Dec 11, 2026.
