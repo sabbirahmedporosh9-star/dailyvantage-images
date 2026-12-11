@@ -1759,3 +1759,17 @@ Facts: Google blog Dec 10, 2026 (blog.google Gemini Transcribe 1); Digital Trend
 | Photo | Wikimedia Commons, File:Punch the Monkey Ichikawa City Zoo 2026 8.png (https://commons.wikimedia.org/wiki/File:Punch_the_Monkey_Ichikawa_City_Zoo_2026_8.png); Reel also uses File:Punch the Monkey Ichikawa City Zoo 2026.png | Daiei Onoguchi | CC BY-SA 4.0 |
 | Music (Reel) | Dreamy Flashback | Kevin MacLeod (incompetech.com) | CC BY 4.0 |
 Facts: The Guardian, Dec 11, 2026 (Justin McCurry); Reuters, Dec 11, 2026.
+
+### 2026-12-11 7pm: Reel 2026/12/11/2030-final.mp4 (Claude Duet is out of research preview, meme_casual 18.9s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 5528007, 19798266, 4065630, 10374892, 7652166, 19798269 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; adults typing on laptops, desk calendars and planners; no Anthropic footage) |
+| Music | Funky Chunk | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Funky Chunk" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Claude by Anthropic, Dec 10, 2026 (claude.com/resources/articles/claude-duet-waitlist-lifted); SiliconANGLE Dec 10, 2026.
+
+### 2026-12-11 7pm: Reel 2026/12/11/2230-final.mp4 (DeepMind AlphaFold Kinome, glitch_tech 15.0s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 8533280, 8327087, 8327066, 8381525, 8326123, 5741034, 8533270 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; adult scientists using microscopes; no DeepMind footage) |
+| Music | Voltaic | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Voltaic" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Google DeepMind blog, Dec 10, 2026 (AlphaFold Kinome).
