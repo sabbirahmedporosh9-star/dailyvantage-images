@@ -1717,3 +1717,24 @@ Facts: OpenAI "How much water and electricity does AI use?" Dec 9, 2026; CNBC TV
 | Footage | https://x.com/Astro_Jessica/status/2130015515120644104 (official post, Dec 7, 2026; 12s, used in full plus slow-motion replays; original audio muted) | NASA / Jessica Meir | NASA astronaut footage, public domain (US government work); credited "Video: NASA / Jessica Meir" |
 | Music | Monkeys Spinning Monkeys | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Monkeys Spinning Monkeys" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Jessica Meir X post Dec 7, 2026; The Times of Israel liveblog Dec 8, 2026; CNBC TV18 Dec 9, 2026; The Jerusalem Post Dec 9, 2026.
+
+### 2026-12-11 7am: Reel 2026/12/11/1230-final.mp4 (TIME 2026 Person of the Year: Anthropic CEO Dario Amodei, zoom_reveal 17.8s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 39134702, 12893579, 39134699, 5377697, 36628017, 28709421, 39134701 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; printing presses, code on laptops, data screens; no person shown as Amodei, no TIME cover used) |
+| Music | Pamgaea | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Pamgaea" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: TIME / PR Newswire Dec 10, 2026; time.com (Sam Jacobs, Dec 10, 2026); Reuters Dec 10, 2026; The Guardian Dec 10, 2026; The Hollywood Reporter Dec 10, 2026.
+
+### 2026-12-11 7am: Reel 2026/12/11/1930-final.mp4 (Samsung Intelligent Eyewear with Gemini on sale, fast_cut_beat 17.9s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 6532091, 7262267, 6539168, 36062232, 7710486, 9187966, 29977289 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; adults wearing ordinary glasses, not the Samsung product) |
+| Music | Raving Energy | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Raving Energy" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Samsung US Newsroom (updated Dec 10, 2026); samsung.com/us intelligent-eyewear specs; Make Tech Easier Nov 13, 2026; Android Authority Nov 12, 2026.
+
+### 2026-12-11 7am: Reel 2026/12/11/2130-final.mp4 (Google Year in Search 2026 global, kinetic_text 17.6s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 13929579, 8128417, 7233647, 7989387, 8003613, 36452379 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; phone, game controller, cinema audiences, headphones; no game/film footage) |
+| Music | Easy Lemon | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Easy Lemon" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Google Year in Search 2026 global page (trends.google.com/trends/yis/2026/GLOBAL/); Search Engine Journal Dec 10, 2026; TechResearch Online Dec 9, 2026.
