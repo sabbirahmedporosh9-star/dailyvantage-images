@@ -1745,3 +1745,10 @@ Facts: Google Year in Search 2026 global page (trends.google.com/trends/yis/2026
 | Footage | Pexels videos 7914811, 7774567, 9071005, 8128419, 7915042 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; gamers at LAN event, hands on controllers, headsets; no game or show footage) |
 | Music | Itty Bitty 8 Bit | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Itty Bitty 8 Bit" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: GameSpot Dec 10, 2026 (winners list); VGC Dec 11, 2026; Gematsu Dec 10, 2026.
+
+### 2026-12-11 3pm: Reel 2026/12/11/1730-final.mp4 (YouTube's automatic captions now run on Google's Gemini Transcribe, screen_ui 15.5s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 7226924, 7815137, 9130470, 10145286, 7326651, 7681177 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; adults watching/using phones with headphones; no YouTube footage) |
+| Music | Pixel Peeker Polka - faster | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Pixel Peeker Polka - faster" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Google blog Dec 10, 2026 (blog.google Gemini Transcribe 1); Digital Trends Dec 10, 2026.
