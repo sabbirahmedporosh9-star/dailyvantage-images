@@ -1773,3 +1773,24 @@ Facts: Claude by Anthropic, Dec 10, 2026 (claude.com/resources/articles/claude-d
 | Footage | Pexels videos 8533280, 8327087, 8327066, 8381525, 8326123, 5741034, 8533270 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; adult scientists using microscopes; no DeepMind footage) |
 | Music | Voltaic | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Voltaic" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Google DeepMind blog, Dec 10, 2026 (AlphaFold Kinome).
+
+### 2026-12-12 7am: Reel 2026/12/12/1230-final.mp4 (Instagram's Edits app now has a $4.99 plan, split_screen 17.9s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 12691874, 13929660, 13929670, 9384669, 33718460, 7610987, 7805132, 34236699 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; adult creators filming with phones/ring lights, clouds, phone editing; no Edits app footage) |
+| Music | Digital Lemonade | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Digital Lemonade" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Instagram Edits blog, Dec 10, 2026 (edits.instagram.com/blog/edits-cloud-edits-plus); TechCrunch, Dec 10, 2026.
+
+### 2026-12-12 7am: Reel 2026/12/12/1930-final.mp4 (YouTube dynamic thumbnails, news_ticker 14.6s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 6944164, 39425812, 38410501, 34149137, 10374888, 6948559, 12433212, 38410499 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; adult creators, editing setups, phones; no YouTube footage) |
+| Music | Volatile Reaction | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Volatile Reaction" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Neal Mohan on X, Dec 11, 2026; Tubefilter, Dec 10, 2026; YouTube Help (dynamic thumbnails).
+
+### 2026-12-12 7am: Reel 2026/12/12/2130-final.mp4 (34 stranded seal pups returned to Bird Island, zoom_reveal 17.7s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 36264274, 38438882, 37659733, 36985151, 20501969, 35311069, 36991136, 36264259 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; seals/sea lions on beaches, orange rescue boat; not footage of this rescue) |
+| Music | Take a Chance | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Take a Chance" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: NSRI Gqeberha release, Dec 9, 2026; Daily Maverick, Dec 8, 2026.
