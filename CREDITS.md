@@ -1808,3 +1808,10 @@ Facts: OpenAI blog "Introducing GPT-6.3 Astra", Dec 11, 2026; Reuters (via The S
 | Footage | Official SpaceX X post https://x.com/SpaceX/status/2131388801524371564 (liftoff, Dec 11, 2026), src 5.5-30.0s, original audio muted | SpaceX | Official SpaceX video, credited "Video: SpaceX" |
 | Music | Heroic Age | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Heroic Age" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: spacex.com/launches/nrol53; NRO press release Dec 11, 2026; Space.com Dec 11, 2026.
+
+### 2026-12-12 3pm: Reel 2026/12/12/1745-final.mp4 (Singing Amazon driver gets $5,170 after doorbell-camera Christmas song, kinetic_text 16.6s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 13443899, 6405951, 6265853, 4076196, 6994932, 6868196, 3955643, 6308497 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; generic couriers at doors, phone, Christmas lights; not footage of this event or these people) |
+| Music | Funk Game Loop | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Funk Game Loop" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: CBS News Atlanta (Ryan Dennis, updated Dec 10, 2026); WRDW (Dec 10, 2026).
