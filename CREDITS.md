@@ -1815,3 +1815,17 @@ Facts: spacex.com/launches/nrol53; NRO press release Dec 11, 2026; Space.com Dec
 | Footage | Pexels videos 13443899, 6405951, 6265853, 4076196, 6994932, 6868196, 3955643, 6308497 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; generic couriers at doors, phone, Christmas lights; not footage of this event or these people) |
 | Music | Funk Game Loop | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Funk Game Loop" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: CBS News Atlanta (Ryan Dennis, updated Dec 10, 2026); WRDW (Dec 10, 2026).
+
+### 2026-12-12 7pm: Reel 2026/12/13/0830-final.mp4 (Stray golden retriever Link adopted by the deputy who rescued him, meme_casual 18.4s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 36195827, 37422953, 7469714, 29609530, 6235742, 7515865 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; generic dogs and vet clinics, not footage of Link or the people in the story) |
+| Music | Run Amok | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Run Amok" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: WSU Insider "Injured golden retriever finds forever home with the deputy who rescued him", Dec 11, 2026.
+
+### 2026-12-12 7pm: Reel 2026/12/13/1030-final.mp4 (YouTube launches books hub youtube.com/books, countdown_list 15.1s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 29582653, 7217601, 6771553, 7815123, 6279431 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; generic reading/library/phone footage, no YouTube UI) |
+| Music | Severe Tire Damage | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Severe Tire Damage" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: YouTube blog "Starting a new chapter for books on YouTube", Dec 10, 2026; The Verge, Dec 10, 2026.
