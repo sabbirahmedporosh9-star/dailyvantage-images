@@ -1801,3 +1801,10 @@ Facts: NSRI Gqeberha release, Dec 9, 2026; Daily Maverick, Dec 8, 2026.
 | Footage | Pexels videos 5925283, 5377697, 12893579, 5495899, 8266177, 7989667 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; adults coding on laptops; no OpenAI/ChatGPT UI shown) |
 | Music | Newer Wave | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Newer Wave" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: OpenAI blog "Introducing GPT-6.3 Astra", Dec 11, 2026; Reuters (via The Star), Dec 12, 2026.
+
+### 2026-12-12 11am: Reel 2026/12/12/1530-final.mp4 (SpaceX Falcon 9 NROL-53 launch, cablgram_clip 27.9s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Official SpaceX X post https://x.com/SpaceX/status/2131388801524371564 (liftoff, Dec 11, 2026), src 5.5-30.0s, original audio muted | SpaceX | Official SpaceX video, credited "Video: SpaceX" |
+| Music | Heroic Age | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Heroic Age" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: spacex.com/launches/nrol53; NRO press release Dec 11, 2026; Space.com Dec 11, 2026.
