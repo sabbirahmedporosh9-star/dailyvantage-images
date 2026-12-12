@@ -1794,3 +1794,10 @@ Facts: Neal Mohan on X, Dec 11, 2026; Tubefilter, Dec 10, 2026; YouTube Help (dy
 | Footage | Pexels videos 36264274, 38438882, 37659733, 36985151, 20501969, 35311069, 36991136, 36264259 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; seals/sea lions on beaches, orange rescue boat; not footage of this rescue) |
 | Music | Take a Chance | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Take a Chance" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: NSRI Gqeberha release, Dec 9, 2026; Daily Maverick, Dec 8, 2026.
+
+### 2026-12-12 9am: Reel 2026/12/12/0930-final.mp4 (OpenAI launches GPT-6.3 Astra, screen_ui 19.7s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 5925283, 5377697, 12893579, 5495899, 8266177, 7989667 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; adults coding on laptops; no OpenAI/ChatGPT UI shown) |
+| Music | Newer Wave | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Newer Wave" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: OpenAI blog "Introducing GPT-6.3 Astra", Dec 11, 2026; Reuters (via The Star), Dec 12, 2026.
