@@ -1829,3 +1829,17 @@ Facts: WSU Insider "Injured golden retriever finds forever home with the deputy 
 | Footage | Pexels videos 29582653, 7217601, 6771553, 7815123, 6279431 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; generic reading/library/phone footage, no YouTube UI) |
 | Music | Severe Tire Damage | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Severe Tire Damage" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: YouTube blog "Starting a new chapter for books on YouTube", Dec 10, 2026; The Verge, Dec 10, 2026.
+
+### 2026-12-13 7am: Reel 2026/12/13/1300-final.mp4 (OpenAI Jony Ive device reveal moves to 2027, fast_cut_beat 19.9s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 6855615, 7146884, 6755168, 6856842, 7857064 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; generic smart speakers, sketching, circuit board; not OpenAI's device) |
+| Music | Cut and Run | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Cut and Run" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Fortune exclusive (via Yahoo, Dec 12, 2026); Reuters "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports", Dec 11/12, 2026.
+
+### 2026-12-13 7am: Reel 2026/12/13/1930-final.mp4 (WhatsApp blocks general-purpose AI agents from Dec 14, glitch_tech 13.3s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 7279035, 7362704, 8328101, 15689201, 7822022 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; generic phones/robot arm, no WhatsApp UI) |
+| Music | Bit Shift | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Bit Shift" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: CNET "Meta Will Start Blocking AI Agents From WhatsApp", Dec 11, 2026 (Meta spokesperson statement); TechCrunch Dec 10, 2026; Engadget Dec 10, 2026.
