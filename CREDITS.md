@@ -1869,3 +1869,17 @@ Facts: Google Keyword blog "Search Live adds new visual responses for your voice
 |---|---|---|---|
 | Photo | https://commons.wikimedia.org/wiki/File:Nasdaq_Tower_May_2026.jpg (taken 12 May 2026; cropped) | Nielsoncaetanosalmeron | CC BY 4.0 |
 Facts: Bloomberg via Yahoo Finance "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle", Dec 12, 2026 (Nasdaq release Dec 11).
+
+### 2026-12-13 7pm: Reel 2026/12/13/2300-final.mp4 (AI boom drives record computer price rises, news_ticker 17.1s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 10470834, 8480685, 6755168, 8937985, 10374892, 8937986, 7423951 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; generic laptops/RAM/circuit boards) |
+| Music | Exit the Premises | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Exit the Premises" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Financial Times "AI boom drives record rise in computer prices" (Ray Douglas, Amy Borrett), Dec 13, 2026.
+
+### 2026-12-13 7pm: Reel 2026/12/14/0930-final.mp4 (MiniMax restricts M4 after unexpected cryptography strength, zoom_reveal 19.3s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 5377697, 5925283, 5377775, 5925286, 6331338 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; generic code screens/laptops) |
+| Music | Hitman | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Hitman" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Financial Times "Chinese lab restricts AI model after unexpected strength in cryptography" (Cheng Leng), Dec 11, 2026; Bloomberg "MiniMax Says New AI Model Surprisingly Adept at Cryptography", Dec 11, 2026.
