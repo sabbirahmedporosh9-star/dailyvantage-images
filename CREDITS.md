@@ -1843,3 +1843,16 @@ Facts: Fortune exclusive (via Yahoo, Dec 12, 2026); Reuters "OpenAI will not rev
 | Footage | Pexels videos 7279035, 7362704, 8328101, 15689201, 7822022 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; generic phones/robot arm, no WhatsApp UI) |
 | Music | Bit Shift | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Bit Shift" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: CNET "Meta Will Start Blocking AI Agents From WhatsApp", Dec 11, 2026 (Meta spokesperson statement); TechCrunch Dec 10, 2026; Engadget Dec 10, 2026.
+
+### 2026-12-13 11am: Reel 2026/12/13/1530-final.mp4 (SpaceX Super Heavy Booster 23 full-duration static fire, cablgram_clip 27.2s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | SpaceX official post https://x.com/SpaceX/status/2131794819584491979 (both videos: drone view 12.85-30.0s, ground angle 0.6-10.0s; original audio muted) | SpaceX | Official SpaceX release, credited "Video: SpaceX" |
+| Music | Industrial Revolution | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Industrial Revolution" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: SpaceX X post "Full-duration static fire with Super Heavy Booster 23 in advance of Flight 16", Dec 12, 2026; NASASpaceflight live coverage/X posts, Dec 11, 2026 (33-engine test, Starbase Pad 2).
+
+### 2026-12-13 11am: IG carousel 2026/12/13/1730-carousel-{1..6}-*-final.jpg (Threads Friends, YouTube GIF comments + Create teleprompter, Midjourney V9)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Stills | Pexels videos 5045928, 7655403, 6611954, 7514334, 2631019 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; generic people/phones/screens, no app UI) |
+Facts: TechCrunch "Threads gets its own version of Instagram's 'Close Friends'", Dec 11, 2026; Neal Mohan (YouTube CEO) X post Dec 11, 2026; Midjourney "Version 9" announcement, Dec 9, 2026.
