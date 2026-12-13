@@ -1883,3 +1883,5 @@ Facts: Financial Times "AI boom drives record rise in computer prices" (Ray Doug
 | Footage | Pexels videos 5377697, 5925283, 5377775, 5925286, 6331338 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; generic code screens/laptops) |
 | Music | Hitman | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Hitman" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Financial Times "Chinese lab restricts AI model after unexpected strength in cryptography" (Cheng Leng), Dec 11, 2026; Bloomberg "MiniMax Says New AI Model Surprisingly Adept at Cryptography", Dec 11, 2026.
+
+| 2026/12/13/2145-final.jpg | https://commons.wikimedia.org/wiki/File:Lee_Majors_by_Gage_Skidmore.jpg | Gage Skidmore | CC BY-SA 3.0 | 2016-06-04 |
