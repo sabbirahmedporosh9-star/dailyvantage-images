@@ -1856,3 +1856,16 @@ Facts: SpaceX X post "Full-duration static fire with Super Heavy Booster 23 in a
 |---|---|---|---|
 | Stills | Pexels videos 5045928, 7655403, 6611954, 7514334, 2631019 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; generic people/phones/screens, no app UI) |
 Facts: TechCrunch "Threads gets its own version of Instagram's 'Close Friends'", Dec 11, 2026; Neal Mohan (YouTube CEO) X post Dec 11, 2026; Midjourney "Version 9" announcement, Dec 9, 2026.
+
+### 2026-12-13 3pm: Reel 2026/12/13/2130-final.mp4 (Google Search Live adds visual responses, screen_ui 19.2s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 5234890, 8551158, 12691878, 5791989, 18156336, 8871260, 7011568 (https://www.pexels.com/video/<id>/) | Pexels contributors | Pexels License (free to use, illustrative; generic people/phones, no Google UI) |
+| Music | Protofunk | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Protofunk" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Google Keyword blog "Search Live adds new visual responses for your voice conversations" (Tejas Mehta), Dec 10, 2026; Android Authority Dec 10, 2026; Google X post Dec 10, 2026.
+
+### 2026-12-13 3pm: FB photo 2026/12/13/1830-final.jpg (Anthropic joins the Nasdaq-100 on Dec. 21)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Photo | https://commons.wikimedia.org/wiki/File:Nasdaq_Tower_May_2026.jpg (taken 12 May 2026; cropped) | Nielsoncaetanosalmeron | CC BY 4.0 |
+Facts: Bloomberg via Yahoo Finance "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle", Dec 12, 2026 (Nasdaq release Dec 11).
