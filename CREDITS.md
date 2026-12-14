@@ -1904,3 +1904,10 @@ Facts: Notebookcheck (Steffen Zahn) "OpenAI claims an AI proof of the abc conjec
 | Image | Commons file page | Author | License | Photo date |
 |---|---|---|---|---|
 | 2026/12/14/0925-final.jpg | https://commons.wikimedia.org/wiki/File%3AWenatchee_washington_azure_datacenter_aerial_1.jpg | Tedder | CC BY 4.0 | 2025-08-22 |
+
+### 2026-12-14 breaking check (09:45 IG Reel, 2026/12/14/0945-final.mp4)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 5925286, 10470834, 5377697, 5377683, 5716235 | Pexels contributors | Pexels License (illustrative stock) |
+| Music | Voltaic | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Voltaic" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Microsoft Azure status page (azure.status.microsoft, last updated 02:40 UTC Dec 14, 2026); The Register (Simon Sharwood), Dec 13, 2026 22:22 UTC.
