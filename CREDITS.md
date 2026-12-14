@@ -1885,3 +1885,17 @@ Facts: Financial Times "AI boom drives record rise in computer prices" (Ray Doug
 Facts: Financial Times "Chinese lab restricts AI model after unexpected strength in cryptography" (Cheng Leng), Dec 11, 2026; Bloomberg "MiniMax Says New AI Model Surprisingly Adept at Cryptography", Dec 11, 2026.
 
 | 2026/12/13/2145-final.jpg | https://commons.wikimedia.org/wiki/File:Lee_Majors_by_Gage_Skidmore.jpg | Gage Skidmore | CC BY-SA 3.0 | 2016-06-04 |
+
+### 2026-12-14 7am: Reel 2026/12/14/1230-final.mp4 (Apple 2027 product frenzy, split_screen 19.4s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 6278834, 15728690, 6612199, 17811915, 8764793, 6611951, 6612204, 4065633 | Pexels contributors | Pexels License (illustrative stock) |
+| Music | Raving Energy | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Raving Energy" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Bloomberg Power On (Mark Gurman) "Apple Plans Its Biggest Product Frenzy Ever for the iPhone's 20th Birthday", Dec 13, 2026; TechCrunch (Anthony Ha) Dec 13, 2026; The Verge (Terrence O'Brien) Dec 13, 2026.
+
+### 2026-12-14 7am: Reel 2026/12/14/2030-final.mp4 (OpenAI internal model claims abc / ERH / Schanuel proofs, kinetic_text 16.9s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 6325273, 12893579, 6324536, 5904780, 7989667, 6324555, 6325271, 5897644 | Pexels contributors | Pexels License (illustrative stock) |
+| Music | Voxel Revolution | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Voxel Revolution" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Notebookcheck (Steffen Zahn) "OpenAI claims an AI proof of the abc conjecture: What is verified", Dec 13, 2026; TechMeasured Dec 13, 2026; openai/math GitHub repository (Dec 12 batch, unreleased internal model); MIT Andrew Sutherland verification pages Dec 12.
