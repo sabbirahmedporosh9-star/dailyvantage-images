@@ -1955,3 +1955,4 @@ Facts: Anthropic Institute "What half a million people want from AI", Dec 10, 20
 | Image | Source | Author | License |
 |---|---|---|---|
 | 2026/12/14/2135-final.jpg | https://www.pexels.com/photo/close-up-of-a-dictionary-4567474/ | Ian Panelo | Pexels License (illustrative) |
+| 2026/12/14/2140-final.mp4 (Reel) | Pexels videos 11384843, 7034162, 8328104, 5647324, 9080219 | Pexels contributors | Pexels License (illustrative); Music "Newer Wave" Kevin MacLeod (incompetech.com), CC BY 4.0 |
