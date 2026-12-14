@@ -1911,3 +1911,17 @@ Facts: Notebookcheck (Steffen Zahn) "OpenAI claims an AI proof of the abc conjec
 | Footage | Pexels videos 5925286, 10470834, 5377697, 5377683, 5716235 | Pexels contributors | Pexels License (illustrative stock) |
 | Music | Voltaic | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Voltaic" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Microsoft Azure status page (azure.status.microsoft, last updated 02:40 UTC Dec 14, 2026); The Register (Simon Sharwood), Dec 13, 2026 22:22 UTC.
+
+### 2026-12-14 11am (15:30 IG / 19:30 FB Reel, 2026/12/14/1530-final.mp4, cablgram_clip)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | SpaceX official X posts 2132297500321051126 (liftoff, used 13.0-27.5s) and 2132299574609957351 (landing, used 4.0-10.5s, 12.0-17.5s); original audio muted | SpaceX | Official company press footage, credited "Video: SpaceX" |
+| Music | Floating Cities | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Floating Cities" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Space.com, Dec 14, 2026 (USSF-321, Vandenberg, Dec 13 6:10 p.m. PST, OCISLY landing ~8.5 min, booster 8th flight, 2nd national-security launch in 3 days, 130th Falcon 9 launch of 2026).
+
+### 2026-12-14 11am (22:30 IG Reel, 2026/12/14/2230-final.mp4, cablgram_clip)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | UBTECH Robotics official X post 2132099713671606544 (87s; used 12-16, 22-28, 31-35, 46.5-51.5, 54.5-59.5, 67.2-69.8s; 26.6s total); original audio muted | UBTECH Robotics | Official company press footage, credited "Video: UBTECH Robotics" |
+| Music | Volatile Reaction | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Volatile Reaction" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: UBTECH Robotics X post Dec 13, 2026 ("Not a deployment—a capability test"); Pandaily Nov 29, 2026 (Walker S3 specs); Guandian / Kuai Keji Dec 13, 2026 (drill details: narrow passages, dust, lighting changes, kneel brace, stretcher).
