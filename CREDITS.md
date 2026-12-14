@@ -1940,3 +1940,12 @@ Facts: Reuters Dec 14, 2026 (Downdetector >32,900 Instagram US reports at 11:36 
 | Footage | Pexels videos 15989686, 4836573, 8720756, 16561462, 8128420, 6331338, 9070658 | Pexels contributors | Pexels License (illustrative) |
 | Music | Itty Bitty 8 Bit | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Itty Bitty 8 Bit" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
 Facts: Tracebit "Agents Play Games" research, Dec 9, 2026; SiliconANGLE Dec 13, 2026 (7 models, 2-hour AWS test, canary credential, Qwen 3.8 Max 104 of 120 min on NetHack, 21% fewer objectives, 27.6 -> 74.2 min); IBTimes UK Dec 13 (Kimi K3 rotated one Tetris piece 4,003 times); Help Net Security / Dark Reading Dec 10-11.
+
+## 2026-12-15
+
+### 2026-12-14 7pm run (Dec 15 09:30 IG / 10:30 FB Reel, 2026/12/15/0930-final.mp4, countdown_list 19.9s)
+| Item | Source | Author | License |
+|---|---|---|---|
+| Footage | Pexels videos 10531835, 12893568, 8828861, 8519571, 8328104 | Pexels contributors | Pexels License (illustrative) |
+| Music | Movement Proposition | Kevin MacLeod (incompetech.com) | CC BY 4.0 ("Movement Proposition" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0) |
+Facts: Anthropic Institute "What half a million people want from AI", Dec 10, 2026 (490,074 interviews, 180 countries, 76% of own-economy anecdotes positive vs 82% negative about others); TechCrunch Dec 13, 2026 (32% develop AI more safely, 27% improve access; not a representative sample); India Today / Times of India Dec 14, 2026.
