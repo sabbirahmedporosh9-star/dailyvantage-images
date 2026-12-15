@@ -1964,3 +1964,11 @@ Facts: Anthropic Institute "What half a million people want from AI", Dec 10, 20
 | 2026/12/15/1230-final.mp4 (Reel, OpenAI Skydive) | Pexels videos 6948559, 7610984, 8090593, 6855611, 7660185, 33315117, 7196218 | Pexels contributors | Pexels License (illustrative); Music "Galactic Rap" Kevin MacLeod (incompetech.com), CC BY 4.0 |
 | 2026/12/15/2030-final.mp4 (Reel, TikTok on Disney+) | Pexels videos 10374888, 7677193, 7233646, 13929660, 7328516, 15689201, 7233635, 6574525 | Pexels contributors | Pexels License (illustrative); Music "Enter the Party" Kevin MacLeod (incompetech.com), CC BY 4.0 |
 Facts: OpenAI "Meet Skydive" Dec 14, 2026; TechCrunch, MacRumors, MacStories Dec 14, 2026. The Walt Disney Company newsroom "TikTok on Disney+ Launches" Dec 14, 2026; Reuters, TechCrunch, The Verge Dec 14, 2026.
+
+## 2026-12-15 (11am run)
+
+| Item | Source | Author | License |
+|---|---|---|---|
+| 2026/12/15/1430-final.mp4 (Reel, Rocket Lab Electron 102nd launch pad camera) | https://x.com/RocketLab/status/2132584294719852689 (0.6-17.5s, slow-mo replay of 9.3-12.4s; original audio muted) | Rocket Lab | Official company press footage (Rocket Lab), credited "Video: Rocket Lab"; Music "Heroic Age" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+| 2026/12/15/1830-final.mp4 (Reel, Boston Dynamics Spot at Kia Georgia) | https://x.com/BostonDynamics/status/2132491932832059566 (14.75-29.7, 33.85-35.45, 37.25-43.8, 45.95-49.9s; original audio muted, talking heads/logo card skipped) | Boston Dynamics | Official company press footage (Boston Dynamics), credited "Video: Boston Dynamics"; Music "Bit Shift" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+Facts: Rocket Lab press release "Mission Success: Rocket Lab Launches 102nd Electron Mission and 23rd Launch in 2026" (GlobeNewswire Dec 14/15, 2026), @RocketLab X Dec 14, 2026, Space.com Dec 14, 2026. Boston Dynamics case study "Spot at Kia Georgia" (Dec 14, 2026), The Herald Business Dec 15, 2026.
