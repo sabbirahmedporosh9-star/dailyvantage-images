@@ -1979,3 +1979,10 @@ Facts: Rocket Lab press release "Mission Success: Rocket Lab Launches 102nd Elec
 | 2026/12/15/1730-final.jpg (FB photo, UK CMA orders Meta to keep rival AI agents on WhatsApp) | https://www.pexels.com/photo/person-using-smartphone-with-whatsapp-app-40716171/ | Julio Lopez | Pexels License (illustrative), credited "Photo: Julio Lopez / Pexels" |
 | 2026/12/15/1930-final.mp4 (Reel, South Korea free "AI for All" launch) | Pexels videos 40806775, 6421438, 37350860, 41577293, 6980602, 34676841, 29918215 | Pexels contributors | Pexels License (illustrative), credited "Video: Pexels (illustrative)"; Music "Pinball Spring" Kevin MacLeod (incompetech.com), CC BY 4.0 |
 Facts: GOV.UK CMA press release "CMA orders Meta to allow rival AI agents access to WhatsApp" (Dec 14, 2026) + CMA interim directions (case 51816) + Reuters Dec 14, 2026. Reuters "South Korea to launch free homegrown AI service" (Dec 14, 2026), KBS World Dec 15, 2026, Chosunbiz Dec 15, 2026.
+
+## 2026-12-15 (7pm run)
+| File | Source | Author | License |
+|---|---|---|---|
+| 2026/12/15/2200-final.mp4 (Reel, Kling 4.5 Preview 45-second AI video) | Pexels videos 39402054, 37446281, 34536743, 25935024, 35145273, 40547951, 34550102, 8085500 | Pexels contributors | Pexels License (illustrative), credited "Video: Pexels (illustrative)"; Music "Rhinoceros" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+| 2026/12/15/d16-0930-final.jpg (FB photo for Dec 16 09:30, Apple delays Siri Recap and Live Rewind on Apple Watch) | https://www.pexels.com/photo/person-wearing-silver-aluminum-case-apple-watch-with-white-sport-band-5081424/ | cottonbro studio | Pexels License (illustrative), credited "Photo: cottonbro studio / Pexels" |
+Facts: Kling AI blog "Kling 4.5 Preview is Now Live!" (Dec 14, 2026), TechNode Dec 15, 2026. 9to5Mac (Apple statement) Dec 14, 2026, MacRumors Dec 14, 2026.
