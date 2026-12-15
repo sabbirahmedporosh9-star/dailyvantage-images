@@ -1972,3 +1972,10 @@ Facts: OpenAI "Meet Skydive" Dec 14, 2026; TechCrunch, MacRumors, MacStories Dec
 | 2026/12/15/1430-final.mp4 (Reel, Rocket Lab Electron 102nd launch pad camera) | https://x.com/RocketLab/status/2132584294719852689 (0.6-17.5s, slow-mo replay of 9.3-12.4s; original audio muted) | Rocket Lab | Official company press footage (Rocket Lab), credited "Video: Rocket Lab"; Music "Heroic Age" Kevin MacLeod (incompetech.com), CC BY 4.0 |
 | 2026/12/15/1830-final.mp4 (Reel, Boston Dynamics Spot at Kia Georgia) | https://x.com/BostonDynamics/status/2132491932832059566 (14.75-29.7, 33.85-35.45, 37.25-43.8, 45.95-49.9s; original audio muted, talking heads/logo card skipped) | Boston Dynamics | Official company press footage (Boston Dynamics), credited "Video: Boston Dynamics"; Music "Bit Shift" Kevin MacLeod (incompetech.com), CC BY 4.0 |
 Facts: Rocket Lab press release "Mission Success: Rocket Lab Launches 102nd Electron Mission and 23rd Launch in 2026" (GlobeNewswire Dec 14/15, 2026), @RocketLab X Dec 14, 2026, Space.com Dec 14, 2026. Boston Dynamics case study "Spot at Kia Georgia" (Dec 14, 2026), The Herald Business Dec 15, 2026.
+
+## 2026-12-15 (3pm run)
+| File | Source | Author | License |
+|---|---|---|---|
+| 2026/12/15/1730-final.jpg (FB photo, UK CMA orders Meta to keep rival AI agents on WhatsApp) | https://www.pexels.com/photo/person-using-smartphone-with-whatsapp-app-40716171/ | Julio Lopez | Pexels License (illustrative), credited "Photo: Julio Lopez / Pexels" |
+| 2026/12/15/1930-final.mp4 (Reel, South Korea free "AI for All" launch) | Pexels videos 40806775, 6421438, 37350860, 41577293, 6980602, 34676841, 29918215 | Pexels contributors | Pexels License (illustrative), credited "Video: Pexels (illustrative)"; Music "Pinball Spring" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+Facts: GOV.UK CMA press release "CMA orders Meta to allow rival AI agents access to WhatsApp" (Dec 14, 2026) + CMA interim directions (case 51816) + Reuters Dec 14, 2026. Reuters "South Korea to launch free homegrown AI service" (Dec 14, 2026), KBS World Dec 15, 2026, Chosunbiz Dec 15, 2026.
