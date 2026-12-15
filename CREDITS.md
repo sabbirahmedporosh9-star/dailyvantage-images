@@ -1956,3 +1956,11 @@ Facts: Anthropic Institute "What half a million people want from AI", Dec 10, 20
 |---|---|---|---|
 | 2026/12/14/2135-final.jpg | https://www.pexels.com/photo/close-up-of-a-dictionary-4567474/ | Ian Panelo | Pexels License (illustrative) |
 | 2026/12/14/2140-final.mp4 (Reel) | Pexels videos 11384843, 7034162, 8328104, 5647324, 9080219 | Pexels contributors | Pexels License (illustrative); Music "Newer Wave" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+
+## 2026-12-15 (7am run)
+
+| Item | Source | Author | License |
+|---|---|---|---|
+| 2026/12/15/1230-final.mp4 (Reel, OpenAI Skydive) | Pexels videos 6948559, 7610984, 8090593, 6855611, 7660185, 33315117, 7196218 | Pexels contributors | Pexels License (illustrative); Music "Galactic Rap" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+| 2026/12/15/2030-final.mp4 (Reel, TikTok on Disney+) | Pexels videos 10374888, 7677193, 7233646, 13929660, 7328516, 15689201, 7233635, 6574525 | Pexels contributors | Pexels License (illustrative); Music "Enter the Party" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+Facts: OpenAI "Meet Skydive" Dec 14, 2026; TechCrunch, MacRumors, MacStories Dec 14, 2026. The Walt Disney Company newsroom "TikTok on Disney+ Launches" Dec 14, 2026; Reuters, TechCrunch, The Verge Dec 14, 2026.
