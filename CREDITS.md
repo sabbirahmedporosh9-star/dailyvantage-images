@@ -2020,3 +2020,10 @@ Facts: Halter press release "Halter raises US$255M Series F at US$5.3B valuation
 | 2026/12/16/1720-final.jpg (FB photo, Meta teen safety tools) | https://www.pexels.com/photo/person-using-smartphone-with-instagram-app-40716174/ | Julio Lopez | Pexels License (illustrative), credited "Photo: Julio Lopez / Pexels" |
 | 2026/12/16/1745-final.mp4 (Reel, Meta teen safety tools) | Pexels videos 7310864, 9785295, 6958038, 5545115, 6271593, 6335717, 9787494, 17512949 | Pexels contributors | Pexels License (illustrative), credited "Video: Pexels (illustrative)"; Music "Voxel Revolution" Kevin MacLeod (incompetech.com), CC BY 4.0 |
 Facts: Axios "Meta rolls out teen safety tools, pressures rivals" (Maria Curi, Dec 16, 2026); Instagram Help Center "How Meta supports teens on Instagram"; NY AG press release (Aug 26, 2026).
+
+## 2026-12-17 (queued by Dec 16 7pm run)
+| File | Source | Author | License |
+|---|---|---|---|
+| 2026/12/17/0830-final.mp4 (Reel, Don Pettit cosmic-ray camera sensor damage) | NASA video "NASA Astronaut Don Pettit Turns the Camera on Science" (images.nasa.gov Don_Pettit_Science, Apr 2025) and "Earth from Orbit 2014" (GSFC_20150420_Orbit_m11858_2014) | NASA / JSC, NASA Goddard | Public domain (NASA media), credited "Video: NASA (public domain)"; no NASA endorsement implied; Music "Wallpaper" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+| 2026/12/17/1030-final.jpg (FB photo, Amazon Now 30-minute delivery in 300+ US cities) | https://commons.wikimedia.org/wiki/File:Rivian_EDV-700_in_downtown_Omaha.jpg | Mliu92, 2024-05-09 | CC BY-SA 4.0, credited "Photo: Mliu92 / Wikimedia Commons (CC BY-SA 4.0)" |
+Facts: Don Pettit Instagram/X post (Dec 15, 2026); The Verge (Andrew Liszewski, Dec 15, 2026); PetaPixel (Matt Growcoot, Dec 15, 2026); Digital Camera World; Amazon "Amazon Now 30-minute delivery expands to more than 300 cities and towns" (Dec 15, 2026); TechCrunch (Sarah Perez, Dec 15, 2026); GeekWire (Dec 15, 2026).
