@@ -2033,3 +2033,5 @@ Facts: Don Pettit Instagram/X post (Dec 15, 2026); The Verge (Andrew Liszewski, 
 | Image | Source | Author | License | Photo date |
 |---|---|---|---|---|
 | 2026/12/16/2140-final.jpg | https://commons.wikimedia.org/wiki/File:Peter_Neronha,_Attorney_General_of_Rhode_Island.jpg | Kenneth C. Zirkel | CC BY-SA 4.0 | 2023-06-26 |
+| 2026/12/16/2155-final.mp4 (IG Reel, 4 US states sue AI companies over high-risk AI) | Pexels videos 18699645, 8087078, 15439746, 8328103 (illustrative) | Pexels contributors | Pexels License; Music "Volatile Reaction" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+Facts: Rhode Island Attorney General press release (Dec 16, 2026); BBC (Tom Gerken, Jonathan Josephs, Dec 16, 2026); AP (Dec 16, 2026).
