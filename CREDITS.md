@@ -1986,3 +1986,11 @@ Facts: GOV.UK CMA press release "CMA orders Meta to allow rival AI agents access
 | 2026/12/15/2200-final.mp4 (Reel, Kling 4.5 Preview 45-second AI video) | Pexels videos 39402054, 37446281, 34536743, 25935024, 35145273, 40547951, 34550102, 8085500 | Pexels contributors | Pexels License (illustrative), credited "Video: Pexels (illustrative)"; Music "Rhinoceros" Kevin MacLeod (incompetech.com), CC BY 4.0 |
 | 2026/12/15/d16-0930-final.jpg (FB photo for Dec 16 09:30, Apple delays Siri Recap and Live Rewind on Apple Watch) | https://www.pexels.com/photo/person-wearing-silver-aluminum-case-apple-watch-with-white-sport-band-5081424/ | cottonbro studio | Pexels License (illustrative), credited "Photo: cottonbro studio / Pexels" |
 Facts: Kling AI blog "Kling 4.5 Preview is Now Live!" (Dec 14, 2026), TechNode Dec 15, 2026. 9to5Mac (Apple statement) Dec 14, 2026, MacRumors Dec 14, 2026.
+
+## 2026-12-16 (7am run)
+| File | Source | Author | License |
+|---|---|---|---|
+| 2026/12/16/1230-final.mp4 (Reel, EU backs Tesla Assisted Driving EU-wide) | Pexels videos 32024440, 19546046, 32024439, 36633824, 33016018, 39450368, 36337222, 19343050 | Pexels contributors | Pexels License (illustrative), credited "Video: Pexels (illustrative)"; Music "Pamgaea" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+| 2026/12/16/2030-final.mp4 (Reel, Gemini computer use free on Mac) | Pexels videos 6963412, 39425773, 7610994, 5303840, 8937986, 7610996, 34771082, 6633341 | Pexels contributors | Pexels License (illustrative), credited "Video: Pexels (illustrative)"; Music "Funky Chunk" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+| 2026/12/16/1930-final.jpg (FB photo, Claude home screen widgets) | https://www.pexels.com/photo/hand-holding-smartphone-with-modern-interface-displayed-36768423/ | Prashant pacific | Pexels License (illustrative), credited "Photo: Prashant pacific / Pexels" |
+Facts: Reuters, BBC, Electrek, FT, The Verge (Dec 15, 2026); MacRumors, The Verge, Android Authority (Dec 15, 2026); Anthropic claude.com "Make your own phone widgets with Claude", TechCrunch (Dec 15, 2026).
