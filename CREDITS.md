@@ -2013,4 +2013,10 @@ Facts: The Verge (Robert Hart, Dec 15, 2026), AFP via BGNES, MIT Andrew Sutherla
 | 2026/12/16/1830-final.mp4 (Reel, Halter smart cattle collars $5.3B valuation) | Pexels videos 32944246, 5912701, 19424237, 36499576, 8681193 | Pexels contributors (Jonathan David, K, Vikesh zen, Jonathan Ellis, Samed Gojak) | Pexels License (illustrative), credited "Video: Pexels (illustrative)"; Music "Fluffing a Duck" Kevin MacLeod (incompetech.com), CC BY 4.0 |
 | 2026/12/16/2300-final.jpg (FB photo, Wikimedia hardware costs tripled) | https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers_2015-51.jpg | Victor Grigas (VGrigas (WMF)), 2015-07-21 | CC BY-SA 3.0, credited "Photo: Victor Grigas / Wikimedia Commons (CC BY-SA 3.0)" |
 Facts: Halter press release "Halter raises US$255M Series F at US$5.3B valuation" (Dec 15, 2026), TechCrunch (Connie Loizos, Dec 15, 2026), Bloomberg (Dec 15, 2026); Wikimedia Foundation Diff blog "Skyrocketing hardware costs" (Dec 11, 2026), The Verge (Dec 15, 2026).
-| 2026/12/16/1720-final.jpg | https://www.pexels.com/photo/person-using-smartphone-with-instagram-app-40716174/ | Julio Lopez | Pexels License | - |
+
+## 2026-12-16 (5pm breaking run)
+| File | Source | Author | License |
+|---|---|---|---|
+| 2026/12/16/1720-final.jpg (FB photo, Meta teen safety tools) | https://www.pexels.com/photo/person-using-smartphone-with-instagram-app-40716174/ | Julio Lopez | Pexels License (illustrative), credited "Photo: Julio Lopez / Pexels" |
+| 2026/12/16/1745-final.mp4 (Reel, Meta teen safety tools) | Pexels videos 7310864, 9785295, 6958038, 5545115, 6271593, 6335717, 9787494, 17512949 | Pexels contributors | Pexels License (illustrative), credited "Video: Pexels (illustrative)"; Music "Voxel Revolution" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+Facts: Axios "Meta rolls out teen safety tools, pressures rivals" (Maria Curi, Dec 16, 2026); Instagram Help Center "How Meta supports teens on Instagram"; NY AG press release (Aug 26, 2026).
