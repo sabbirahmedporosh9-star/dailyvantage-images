@@ -1994,3 +1994,9 @@ Facts: Kling AI blog "Kling 4.5 Preview is Now Live!" (Dec 14, 2026), TechNode D
 | 2026/12/16/2030-final.mp4 (Reel, Gemini computer use free on Mac) | Pexels videos 6963412, 39425773, 7610994, 5303840, 8937986, 7610996, 34771082, 6633341 | Pexels contributors | Pexels License (illustrative), credited "Video: Pexels (illustrative)"; Music "Funky Chunk" Kevin MacLeod (incompetech.com), CC BY 4.0 |
 | 2026/12/16/1930-final.jpg (FB photo, Claude home screen widgets) | https://www.pexels.com/photo/hand-holding-smartphone-with-modern-interface-displayed-36768423/ | Prashant pacific | Pexels License (illustrative), credited "Photo: Prashant pacific / Pexels" |
 Facts: Reuters, BBC, Electrek, FT, The Verge (Dec 15, 2026); MacRumors, The Verge, Android Authority (Dec 15, 2026); Anthropic claude.com "Make your own phone widgets with Claude", TechCrunch (Dec 15, 2026).
+
+## 2026-12-16 (11am run)
+| File | Source | Author | License |
+|---|---|---|---|
+| 2026/12/16/1630-final.mp4 (Reel, Google Lyria 4 music model) | Pexels videos 8197848, 4985250, 8114965, 12330935, 7586160, 8134927, 8118115, 8135221, 12330933 | Pexels contributors | Pexels License (illustrative), credited "Video: Pexels (illustrative)"; Music "Digital Lemonade" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+Facts: Google blog "Lyria 4: Evolving music generation into co-production" (Dec 15, 2026), The Verge (Dec 15, 2026), Ars Technica (Dec 15, 2026), Google DeepMind Lyria 4 model card.
