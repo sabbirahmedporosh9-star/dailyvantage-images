@@ -2027,3 +2027,9 @@ Facts: Axios "Meta rolls out teen safety tools, pressures rivals" (Maria Curi, D
 | 2026/12/17/0830-final.mp4 (Reel, Don Pettit cosmic-ray camera sensor damage) | NASA video "NASA Astronaut Don Pettit Turns the Camera on Science" (images.nasa.gov Don_Pettit_Science, Apr 2025) and "Earth from Orbit 2014" (GSFC_20150420_Orbit_m11858_2014) | NASA / JSC, NASA Goddard | Public domain (NASA media), credited "Video: NASA (public domain)"; no NASA endorsement implied; Music "Wallpaper" Kevin MacLeod (incompetech.com), CC BY 4.0 |
 | 2026/12/17/1030-final.jpg (FB photo, Amazon Now 30-minute delivery in 300+ US cities) | https://commons.wikimedia.org/wiki/File:Rivian_EDV-700_in_downtown_Omaha.jpg | Mliu92, 2024-05-09 | CC BY-SA 4.0, credited "Photo: Mliu92 / Wikimedia Commons (CC BY-SA 4.0)" |
 Facts: Don Pettit Instagram/X post (Dec 15, 2026); The Verge (Andrew Liszewski, Dec 15, 2026); PetaPixel (Matt Growcoot, Dec 15, 2026); Digital Camera World; Amazon "Amazon Now 30-minute delivery expands to more than 300 cities and towns" (Dec 15, 2026); TechCrunch (Sarah Perez, Dec 15, 2026); GeekWire (Dec 15, 2026).
+
+## 2026-12-16 (9pm breaking)
+
+| Image | Source | Author | License | Photo date |
+|---|---|---|---|---|
+| 2026/12/16/2140-final.jpg | https://commons.wikimedia.org/wiki/File:Peter_Neronha,_Attorney_General_of_Rhode_Island.jpg | Kenneth C. Zirkel | CC BY-SA 4.0 | 2023-06-26 |
