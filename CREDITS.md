@@ -2006,3 +2006,10 @@ Facts: Google blog "Lyria 4: Evolving music generation into co-production" (Dec 
 |---|---|---|---|
 | 2026/12/16/1340-final.mp4 (Reel, OpenAI model proves Beal's conjecture) | Pexels videos 3196425, 8197034, 3196292, 8197042, 6325273, 8197214 | Pexels contributors (Pressmaster, Yan Krukau and others) | Pexels License (illustrative), credited "Video: Pexels (illustrative)"; Music "Sneaky Snitch" Kevin MacLeod (incompetech.com), CC BY 4.0 |
 Facts: The Verge (Robert Hart, Dec 15, 2026), AFP via BGNES, MIT Andrew Sutherland verification page (math.mit.edu/~drew/beal/), Nature (Dec 2026), github.com/openai/math.
+
+## 2026-12-16 (3pm run)
+| File | Source | Author | License |
+|---|---|---|---|
+| 2026/12/16/1830-final.mp4 (Reel, Halter smart cattle collars $5.3B valuation) | Pexels videos 32944246, 5912701, 19424237, 36499576, 8681193 | Pexels contributors (Jonathan David, K, Vikesh zen, Jonathan Ellis, Samed Gojak) | Pexels License (illustrative), credited "Video: Pexels (illustrative)"; Music "Fluffing a Duck" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+| 2026/12/16/2300-final.jpg (FB photo, Wikimedia hardware costs tripled) | https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers_2015-51.jpg | Victor Grigas (VGrigas (WMF)), 2015-07-21 | CC BY-SA 3.0, credited "Photo: Victor Grigas / Wikimedia Commons (CC BY-SA 3.0)" |
+Facts: Halter press release "Halter raises US$255M Series F at US$5.3B valuation" (Dec 15, 2026), TechCrunch (Connie Loizos, Dec 15, 2026), Bloomberg (Dec 15, 2026); Wikimedia Foundation Diff blog "Skyrocketing hardware costs" (Dec 11, 2026), The Verge (Dec 15, 2026).
