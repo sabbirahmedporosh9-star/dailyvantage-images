@@ -2055,3 +2055,10 @@ Facts: Bloomberg (Mark Gurman, "Apple Scales Back Vision Pro Sales, Raising Doub
 
 | 2026/12/17/1720-final.jpg | https://commons.wikimedia.org/wiki/File:Microsoft_365.jpg | KK IN HK | Public domain | 2024-10-15 |
 Facts (17:20 breaking check): Microsoft 365 Status on X (Dec 17, 08:58 and 10:32 UTC); Anadolu Agency (Beril Canakci, Dec 17); Hindustan Times (Dec 17).
+
+## 2026-12-17 (7pm run)
+| File | Source | Author | License |
+|---|---|---|---|
+| 2026/12/17/2300-final.mp4 (Reel, North Korea record $7.4B crypto theft in 2026) | Pexels videos 5377683, 8370540, 6120121, 8370545, 7691584, 5925286, 5377775 (illustrative) | Pexels contributors | Pexels License; Music "Hitman" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+| 2026/12/18/0930-final.mp4 (clip Reel, Google Gemini Live Duplex 1 Pictionary demo) | Official Google video https://x.com/sundarpichai/status/2133291624889458987 (excerpts 5-42s, original audio muted, burned-in subtitles kept) | Google | Official company footage, credited "Video: Google"; Music "Monkeys Spinning Monkeys" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+Facts: TRM Labs "A Record Year for Crypto Hacks, With Nearly USD 9 Billion Stolen" (Dec 14, 2026); TechCrunch (Zack Whittaker, Dec 16, 2026); UPI (Dec 16, 2026); Google blog "Gemini Live 1 and Gemini Live Duplex 1" (Dec 16, 2026); Google DeepMind model card; The New Stack (Dec 16, 2026).
