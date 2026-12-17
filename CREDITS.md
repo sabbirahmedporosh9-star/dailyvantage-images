@@ -2035,3 +2035,11 @@ Facts: Don Pettit Instagram/X post (Dec 15, 2026); The Verge (Andrew Liszewski, 
 | 2026/12/16/2140-final.jpg | https://commons.wikimedia.org/wiki/File:Peter_Neronha,_Attorney_General_of_Rhode_Island.jpg | Kenneth C. Zirkel | CC BY-SA 4.0 | 2023-06-26 |
 | 2026/12/16/2155-final.mp4 (IG Reel, 4 US states sue AI companies over high-risk AI) | Pexels videos 18699645, 8087078, 15439746, 8328103 (illustrative) | Pexels contributors | Pexels License; Music "Volatile Reaction" Kevin MacLeod (incompetech.com), CC BY 4.0 |
 Facts: Rhode Island Attorney General press release (Dec 16, 2026); BBC (Tom Gerken, Jonathan Josephs, Dec 16, 2026); AP (Dec 16, 2026).
+
+## 2026-12-17 (7am run)
+| File | Source | Author | License |
+|---|---|---|---|
+| 2026/12/17/1230-final.mp4 (Reel, Boston Dynamics Spot x Veho parcel-delivery pilot) | Official Boston Dynamics video, https://x.com/BostonDynamics/status/2132850074820485151 (selects 0-57s, original audio muted) | Boston Dynamics | Official company footage shared for news coverage, credited "Video: Boston Dynamics"; Music "Pixel Peeker Polka - faster" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+| 2026/12/17/1400-final.jpg (FB photo, Meta Muse Video 2) | https://www.pexels.com/photo/a-man-filming-himself-using-his-mobile-phone-8359955/ | Ron Lach | Pexels License (illustrative) |
+| 2026/12/17/1930-final.mp4 (Reel, Google Gemini Titanium cyber model) | Pexels videos 41386849, 41386851 (SHOX ART), 32829629, 32829777 (Matias Luge), 36036808, 12893579 (illustrative) | Pexels contributors | Pexels License; Music "Take a Chance" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+Facts: Boston Dynamics press release (Dec 15, 2026); The Robot Report (Dec 15, 2026); Boston Globe (Dec 15, 2026); Google blog "Advancing frontier cyber defense with Gemini Titanium" (Dec 16, 2026); TechCrunch (Lucas Ropek, Dec 16, 2026); Meta Newsroom "Tell Your Story With New Muse Image and Video Features" (Dec 16, 2026); The Verge (Dec 16, 2026).
