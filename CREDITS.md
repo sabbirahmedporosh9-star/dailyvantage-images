@@ -2062,3 +2062,10 @@ Facts (17:20 breaking check): Microsoft 365 Status on X (Dec 17, 08:58 and 10:32
 | 2026/12/17/2300-final.mp4 (Reel, North Korea record $7.4B crypto theft in 2026) | Pexels videos 5377683, 8370540, 6120121, 8370545, 7691584, 5925286, 5377775 (illustrative) | Pexels contributors | Pexels License; Music "Hitman" Kevin MacLeod (incompetech.com), CC BY 4.0 |
 | 2026/12/18/0930-final.mp4 (clip Reel, Google Gemini Live Duplex 1 Pictionary demo) | Official Google video https://x.com/sundarpichai/status/2133291624889458987 (excerpts 5-42s, original audio muted, burned-in subtitles kept) | Google | Official company footage, credited "Video: Google"; Music "Monkeys Spinning Monkeys" Kevin MacLeod (incompetech.com), CC BY 4.0 |
 Facts: TRM Labs "A Record Year for Crypto Hacks, With Nearly USD 9 Billion Stolen" (Dec 14, 2026); TechCrunch (Zack Whittaker, Dec 16, 2026); UPI (Dec 16, 2026); Google blog "Gemini Live 1 and Gemini Live Duplex 1" (Dec 16, 2026); Google DeepMind model card; The New Stack (Dec 16, 2026).
+
+## 2026-12-17 (9pm breaking)
+| File | Source | Author | License |
+|---|---|---|---|
+| 2026/12/17/2130-final.jpg (FB photo, EU fines TikTok €1.9B under DSA) | https://commons.wikimedia.org/wiki/File:TikTok_app.jpg (2020-07-09) | Solen Feyissa | CC BY-SA 2.0 |
+| 2026/12/17/2140-final.mp4 (Reel, EU fines TikTok €1.9B under DSA) | Pexels videos 10374888, 38818423, 6958175, 17512949, 6756650 (illustrative) | Pexels contributors | Pexels License; Music "Raving Energy" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+Facts: AP (Brussels, Dec 17, 2026); European Commission press release IP/26/2854 (Dec 17, 2026); BBC (Dec 17, 2026).
