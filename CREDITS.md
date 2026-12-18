@@ -2077,3 +2077,5 @@ Facts: AP (Brussels, Dec 17, 2026); European Commission press release IP/26/2854
 | 2026/12/18/1600-final.jpg (FB photo, Micron record $63.61B quarterly revenue) | https://commons.wikimedia.org/wiki/File:Micron_MTC40F204681RC48BA1R_20240407_076.jpg (2024-04-07; module enlarged on blurred copy of itself) | PantheraLeo1359531 | CC BY 4.0 |
 | 2026/12/18/1930-final.mp4 (Reel, Netflix exclusive US rights to FIFA World Cup 2030 and 2034) | Pexels videos 11918917, 16651367, 15449021, 6104275, 7100958, 6104279 (illustrative) | Pexels contributors | Pexels License; Music "Severe Tire Damage" Kevin MacLeod (incompetech.com), CC BY 4.0 |
 Facts: Boston Dynamics blog "Actions and Agents for Long-Horizon Work" (Dec 2026); Humanoids Daily (Dec 16, 2026); FIFA media release (Dec 17, 2026); The Verge (Jay Peters, Dec 17, 2026); Micron press release (Dec 17, 2026); CNBC (Katie Tarasov, Dec 17, 2026).
+
+| 2026/12/18/0930-final.jpg | https://commons.wikimedia.org/wiki/File:US_Capitol_dome_Jan_2006.jpg | Diliff | CC BY 2.5 | 2006-01 |
