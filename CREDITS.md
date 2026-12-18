@@ -2079,3 +2079,5 @@ Facts: AP (Brussels, Dec 17, 2026); European Commission press release IP/26/2854
 Facts: Boston Dynamics blog "Actions and Agents for Long-Horizon Work" (Dec 2026); Humanoids Daily (Dec 16, 2026); FIFA media release (Dec 17, 2026); The Verge (Jay Peters, Dec 17, 2026); Micron press release (Dec 17, 2026); CNBC (Katie Tarasov, Dec 17, 2026).
 
 | 2026/12/18/0930-final.jpg | https://commons.wikimedia.org/wiki/File:US_Capitol_dome_Jan_2006.jpg | Diliff | CC BY 2.5 | 2006-01 |
+| 2026/12/18/1530-final.mp4 | https://x.com/astro_Pettit/status/2133366803384693195 | NASA / Don Pettit (@astro_Pettit); Music: "Voxel Revolution" by Kevin MacLeod (incompetech.com) | NASA Public Domain; Music CC BY 4.0 | 2026-12-17 |
+| 2026/12/18/1730-carousel-1..6.jpg | Pexels video stills (17512949, 7683361, 6958175, 10374888, 6756650, 6611954) | Pexels contributors (stock, illustrative) | Pexels License | 2026-12-18 |
