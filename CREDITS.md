@@ -2069,3 +2069,11 @@ Facts: TRM Labs "A Record Year for Crypto Hacks, With Nearly USD 9 Billion Stole
 | 2026/12/17/2130-final.jpg (FB photo, EU fines TikTok €1.9B under DSA) | https://commons.wikimedia.org/wiki/File:TikTok_app.jpg (2020-07-09) | Solen Feyissa | CC BY-SA 2.0 |
 | 2026/12/17/2140-final.mp4 (Reel, EU fines TikTok €1.9B under DSA) | Pexels videos 10374888, 38818423, 6958175, 17512949, 6756650 (illustrative) | Pexels contributors | Pexels License; Music "Raving Energy" Kevin MacLeod (incompetech.com), CC BY 4.0 |
 Facts: AP (Brussels, Dec 17, 2026); European Commission press release IP/26/2854 (Dec 17, 2026); BBC (Dec 17, 2026).
+
+## 2026-12-18 (7am run)
+| File | Source | Author | License |
+|---|---|---|---|
+| 2026/12/18/1230-final.mp4 (clip Reel, Boston Dynamics Atlas sequencing pilot at Hyundai Metaplant America) | Official Boston Dynamics video https://x.com/BostonDynamics/status/2133216674631303508 (excerpts 18-49.6s, staff interview and end logo skipped, original audio muted, selective slow-mo) | Boston Dynamics / Hyundai | Official company footage, credited "Video: Boston Dynamics / Hyundai"; Music "Run Amok" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+| 2026/12/18/1600-final.jpg (FB photo, Micron record $63.61B quarterly revenue) | https://commons.wikimedia.org/wiki/File:Micron_MTC40F204681RC48BA1R_20240407_076.jpg (2024-04-07; module enlarged on blurred copy of itself) | PantheraLeo1359531 | CC BY 4.0 |
+| 2026/12/18/1930-final.mp4 (Reel, Netflix exclusive US rights to FIFA World Cup 2030 and 2034) | Pexels videos 11918917, 16651367, 15449021, 6104275, 7100958, 6104279 (illustrative) | Pexels contributors | Pexels License; Music "Severe Tire Damage" Kevin MacLeod (incompetech.com), CC BY 4.0 |
+Facts: Boston Dynamics blog "Actions and Agents for Long-Horizon Work" (Dec 2026); Humanoids Daily (Dec 16, 2026); FIFA media release (Dec 17, 2026); The Verge (Jay Peters, Dec 17, 2026); Micron press release (Dec 17, 2026); CNBC (Katie Tarasov, Dec 17, 2026).
